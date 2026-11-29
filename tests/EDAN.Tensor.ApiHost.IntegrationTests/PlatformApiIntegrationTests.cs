@@ -1,4 +1,1766 @@
-YªçŠx-®éÜj×¢ëiºÚ+Š§j[h‘éÜ¢éíã­}Ñ:-jZ.¶›­–)Ş³VW‡FW&âÆ–2v÷&¶W&†÷7C°Ğ Ğ§W6–ær7—7FVÒäæWC°Ğ§W6–ær7—7FVÒäæWBä‡GGä§6öã°Ğ§W6–ær7—7FVÒåFW‡Bä§6öã°Ğ§W6–ær7—7FVÒåFW‡C°Ğ§W6–ærÖ–7&÷6ögBä7æWD6÷&RäWF†VçF–6F–öã°Ğ§W6–ærÖ–7&÷6ögBä7æWD6÷&Rä†÷7F–æs°Ğ§W6–ærÖ–7&÷6ögBä7æWD6÷&Rä×f2åFW7F–æs°Ğ§W6–ærÖ–7&÷6ögBä7æWD6÷&RåFW7D†÷7C°Ğ§W6–ærÖ–7&÷6ögBäW‡FVç6–öç2ä6öæf–wW&F–öã°Ğ§W6–ærÖ–7&÷6ögBäW‡FVç6–öç2äFWVæFVæ7”–æ¦V7F–öã°Ğ§W6–ærÖ–7&÷6ögBäW‡FVç6–öç2ä†÷7F–æs°Ğ§W6–ærÖ–7&÷6ögBäFFå7Æ—FS°Ğ§W6–ær‡Væ—C°Ğ§W6–ærTDâåFVç6÷"äFF6WBäÆ–6F–öâä'7G&7F–öç3°Ğ§W6–ærTDâåFVç6÷"äFF6WBäÆ–6F–öâåfÆ–FF–öã°Ğ§W6–ærTDâåFVç6÷"åv÷&¶W"äÆ–6F–öâä'7G&7F–öç3°Ğ§W6–ærTDâåFVç6÷"åv÷&¶W"äÆ–6F–öâäW†V7WF–öã°Ğ§W6–ærTDâåFVç6÷"åv÷&¶W"äFöÖ–âäÖöFVÃ°Ğ§W6–ærTDâåFVç6÷"åv÷&¶W"ä–æg&7G'V7GW&RåW'6—7FVæ6S°Ğ§W6–ærFF6WEfÆ–FF–öåF6´†æFÆW"Òv÷&¶W&†÷7C£¤TDâåFVç6÷"åv÷&¶W$†÷7Bä†æFÆW'2äFF6WEfÆ–FF–öåF6´†æFÆW#°Ğ§W6–ærTDâåFVç6÷"åÆFf÷&ÒäFöÖ–âäÖöFVÃ°Ğ§W6–ærTDâåFVç6÷"åÆFf÷&Òä–æg&7G'V7GW&RåW'6—7FVæ6S°Ğ§W6–ærTDâåFVç6÷"åÆFf÷&Òä–æg&7G'V7GW&Rä–çf—FF–öç3°Ğ§W6–ærTDâåFVç6÷"äFF6WBä–æg&7G'V7GW&RåW'6—7FVæ6S°Ğ§W6–ærTDâåFVç6÷"äFF6WBä–æg&7G'V7GW&RåfÆ–FF–öã°Ğ§W6–ærTDâåFVç6÷"ä†÷7E6W'f–6W2å6W'f–6W3°Ğ§W6–ærÖ–7&÷6ögBäVçF—G”g&ÖWv÷&´6÷&S°Ğ Ğ¦æÖW76RTDâåFVç6÷"ä”†÷7Bä–çFVw&F–öåFW7G3°Ğ Ğ¢òòòÇ7VÖÖ'“ä’†÷7NÉÙ‚÷Vä’Â¸ºNÊIFVæçBÈhÎÈhÒ»ò¸ÛÉÛNØK«‹»	‚«hÎÙYÂ«+Ş«8Nº[Â«(ÊiŞÙZ¸¸¸ºBãÂ÷7VÖÖ'“àĞ§V&Æ–26VÆVB6Æ72ÆFf÷&Ô”–çFVw&F–öåFW7G0Ğ§°Ğ¢´f7EĞĞ¢V&Æ–27–æ2F6²fW'6–öæVDÖöGVÆTVæGö–çG4W‡÷6T6öçG&7Df—'7E&÷WFW4æEFVæçD&÷VæF'’‚Ğ¢°Ğ¢W6–ærf"f7F÷'’ÒæWr”†÷7Df7F÷'’‚“°Ğ¢W6–ærf"6Æ–VçBÒf7F÷'’ä7&VFT6Æ–VçB‚“°Ğ¢6Æ–VçBäFVfVÇE&WVW7D†VFW'2äFB‚%‚ÕFW7BÕ7V&¦V7B"Â&ÖöGVÆRÖFÖ–â"“°Ğ¢6Æ–VçBäFVfVÇE&WVW7D†VFW'2äFB‚%‚ÕFW7BÕ&öÆR"Â'ÆFf÷&ÕöFÖ–â"“°Ğ¢f"7Vff—‚ÒwV–BäæWtwV–B‚’åFõ7G&–ær‚$â"•²âã…Ó°Ğ¢W6–ærf"FVæçE&W7öç6RÒv—B6Æ–VçBå÷7D4§6öä7–æ2‚"ö’÷ÆFf÷&Ò÷FVæçG2"ÂæWr²6öFRÒB$ÔôB×·7Vff—‡Ò"ÂæÖRÒ$ÖöGVÆRFW7BFVæçB"Ò“°Ğ¢76W'BäWVÂ„‡GG7FGW46öFRä7&VFVBÂFVæçE&W7öç6Rå7FGW46öFR“°Ğ¢f"FVæçD–BÒv—B&VD–D7–æ2‡FVæçE&W7öç6R“°Ğ¢76W'BäWVÂ„‡GG7FGW46öFRäæô6öçFVçBÂ†v—B6Æ–VçBå÷7D7–æ2‚B"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒö7F—fFR"ÂçVÆÂ’’å7FGW46öFR“°Ğ¢76W'BäWVÂ„‡GG7FGW46öFRä7&VFVBÂ†v—B6Æ–VçBå÷7D4§6öä7–æ2‚B"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöÖVÖ&W'6†—2"ÂæWr²7V&¦V7D–BÒ&ÖöGVÆRÖFÖ–â"Â&öÆRÒ$FÖ–æ—7G&F÷""Ò’’å7FGW46öFR“°Ğ¢6Æ–VçBäFVfVÇE&WVW7D†VFW'2å&VÖ÷fR‚%‚ÕFW7BÕ&öÆR"“°Ğ¢6Æ–VçBäFVfVÇE&WVW7D†VFW'2äFB‚%‚ÕFW7BÕ&öÆR"Â'FVæçEöÖVÖ&W""“°Ğ¢6Æ–VçBäFVfVÇE&WVW7D†VFW'2å&VÖ÷fR‚%‚ÕFW7BÕ7V&¦V7B"“°Ğ¢6Æ–VçBäFVfVÇE&WVW7D†VFW'2äFB‚%‚ÕFW7BÕ7V&¦V7B"Â&ÖöGVÆRÖFÖ–â"“°Ğ¢6Æ–VçBäFVfVÇE&WVW7D†VFW'2äFB‚%‚ÕFVæçBÔ–B"ÂFVæçD–BåFõ7G&–ær‚’“°Ğ Ğ¢W6–ærf"ÖVçRÒv—B6Æ–VçBå÷7D4§6öä7–æ2‚B"ö’÷c÷7—7FVÒöÖVçW3÷FVæçD–C×·FVæçD–C¤GÒ"ÂæWpĞ¢°Ğ¢6öFRÒ$„ôÔR"ÂæÖRÒ$†öÖR"ÂF‚Ò"ö†öÖR"Â—4Væ&ÆVBÒG'VPĞ¢Ò“°Ğ¢76W'BäWVÂ„‡GG7FGW46öFRä7&VFVBÂÖVçRå7FGW46öFR“°Ğ Ğ¢W6–ærf"6öFW2Òv—B6Æ–VçBävWD7–æ2‚B"ö’÷cöÖ7FW"ö6öFW3÷FVæçD–C×·FVæçD–C¤GÒgvSÓgvU6—¦SÓ"“°Ğ¢76W'BäWVÂ„‡GG7FGW46öFRäô²Â6öFW2å7FGW46öFR“°Ğ Ğ¢W6–ærf"v÷&²Òv—B6Æ–VçBå÷7D4§6öä7–æ2‚B"ö’÷cö'W6–æW72÷v÷&²Ö—FV×3÷FVæçD–C×·FVæçD–C¤GÒ"ÂæWpĞ¢°Ğ¢v÷&µG—RÒ$õ$DU""Â&VfW&Væ6TæòÒ$õ$BÓ Ğ¢Ò“°Ğ¢76W'BäWVÂ„‡GG7FGW46öFRä7&VFVBÂv÷&²å7FGW46öFR“°Ğ Ğ¢W6–ærf"Ö—6ÖF6‚Òv—B6Æ–VçBävWD7–æ2‚B"ö’÷c÷7—7FVÒöÖVçW3÷FVæçD–C×´wV–BäæWtwV–B‚“¤GÒ"“°Ğ¢76W'BäWVÂ„‡GG7FGW46öFRä&E&WVW7BÂÖ—6ÖF6‚å7FGW46öFR“°Ğ Ğ¢6Æ–VçBäFVfVÇE&WVW7D†VFW'2å&VÖ÷fR‚%‚ÕFVæçBÔ–B"“°Ğ¢6Æ–VçBäFVfVÇE&WVW7D†VFW'2äFB‚%‚ÕFVæçBÔ–B"ÂwV–BäæWtwV–B‚’åFõ7G&–ær‚$B"’“°Ğ¢W6–ærf"Ö—6ÖF6†VD†VFW"Òv—B6Æ–VçBävWD7–æ2‚B"ö’÷c÷7—7FVÒöÖVçW3÷FVæçD–C×·FVæçD–C¤GÒ"“°Ğ¢76W'BäWVÂ„‡GG7FGW46öFRä&E&WVW7BÂÖ—6ÖF6†VD†VFW"å7FGW46öFR“°Ğ¢76W'BäWVÂ‚'FVæçBæ6öçFW‡EöÖ—6ÖF6‚"Âv—B&VDW'&÷$6öFT7–æ2†Ö—6ÖF6†VD†VFW"’“°Ğ¢ĞĞ Ğ¢òòòÇ7VÖÖ'“îËH¸ÈÈ9ŞÈK+~ÊÙ¨Ì+~ÉêÎÊNÈj+~È‰¹ÛŞ«;ÂFVæçB«HºjÎÉé«+Ş«8Nº[ÂÈºNÊ	Â…EEÉ©NË*ŞÉËÎºÂ«(ÊiŞÙZ¸¸¸ºBãÂ÷7VÖÖ'“àĞ¢´f7EĞĞ¢V&Æ–27–æ2F6²–çf—FF–öä‡GG6Öö¶T6÷fW'5Fö¶VäÆ–fV7–6ÆTæEFVæçD&÷VæF'’‚Ğ¢°Ğ¢W6–ærf"f7F÷'’ÒæWr”†÷7Df7F÷'’‚“°Ğ¢W6–ærf"6Æ–VçBÒf7F÷'’ä7&VFT6Æ–VçB‚“°Ğ¢6Æ–VçBäFVfVÇE&WVW7D†VFW'2äFB‚%‚ÕFW7BÕ7V&¦V7B"Â'ÆFf÷&ÒÖFÖ–â"“°Ğ¢6Æ–VçBäFVfVÇE&WVW7D†VFW'2äFB‚%‚ÕFW7BÕ&öÆR"Â'ÆFf÷&ÕöFÖ–â"“°Ğ¢f"7Vff—‚ÒwV–BäæWtwV–B‚’åFõ7G&–ær‚$â"•²âã…Ó°Ğ Ğ¢W6–ærf"FVæçE&W7öç6RÒv—B6Æ–VçBå÷7D4§6öä7–æ2‚"ö’÷ÆFf÷&Ò÷FVæçG2"ÂæWr²6öFRÒB$”åb×·7Vff—‡Ò"ÂæÖRÒ.ËH¸ÈÆ–fV7–6ÆRFVæçB"Ò“°Ğ¢76W'BäWVÂ„‡GG7FGW46öFRä7&VFVBÂFVæçE&W7öç6Rå7FGW46öFR“°Ğ¢f"FVæçD–BÒv—B&VD–D7–æ2‡FVæçE&W7öç6R“°Ğ¢76W'BäWVÂ„‡GG7FGW46öFRäæô6öçFVçBÂ†v—B6Æ–VçBå÷7D7–æ2‚B"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒö7F—fFR"ÂçVÆÂ’’å7FGW46öFR“°Ğ¢76W'BäWVÂ„‡GG7FGW46öFRä7&VFVBÂ†v—B6Æ–VçBå÷7D4§6öä7–æ2‚B"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöÖVÖ&W'6†—2"ÂæWr²7V&¦V7D–BÒ&–çf—FF–öâÖFÖ–â"Â&öÆRÒ$FÖ–æ—7G&F÷""Ò’’å7FGW46öFR“°Ğ Ğ¢6Æ–VçBäFVfVÇE&WVW7D†VFW'2å&VÖ÷fR‚%‚ÕFW7BÕ7V&¦V7B"“°Ğ¢6Æ–VçBäFVfVÇE&WVW7D†VFW'2å&VÖ÷fR‚%‚ÕFW7BÕ&öÆR"“°Ğ¢6Æ–VçBäFVfVÇE&WVW7D†VFW'2äFB‚%‚ÕFW7BÕ7V&¦V7B"Â&–çf—FF–öâÖFÖ–â"“°Ğ¢6Æ–VçBäFVfVÇE&WVW7D†VFW'2äFB‚%‚ÕFVæçBÔ–B"ÂFVæçD–BåFõ7G&–ær‚’“°Ğ Ğ¢W6–ærf"–çf—FF–öå&W7öç6RÒv—B6Æ–VçBå÷7D4§6öä7–æ2‚B"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒ÷W6W'2ö–çf—FF–öç2"ÂæWpĞ¢°Ğ¢VÖ–ÂÒB&–çf—FR×·7Vff—‡ÔW†×ÆRæ6öÒ"ÀĞ¢F—7Æ”æÖRÒ.ËH¸ÈÈ*ÎÉªÉé"ÀĞ¢Æ–fWF–ÖTF—2ÒpĞ¢Ò“°Ğ¢76W'BåG'VR†–çf—FF–öå&W7öç6Rå7FGW46öFRÓÒ‡GG7FGW46öFRä7&VFVBÀĞ¢v—B–çf—FF–öå&W7öç6Rä6öçFVçBå&VD57G&–æt7–æ2‚’“°Ğ¢f"–çf—FF–öä–BÒv—B&VDwV–D7–æ2†–çf—FF–öå&W7öç6RÂ&–çf—FF–öä–B"“°Ğ¢f"FVÆ—fW'’Òf7F÷'’å6W'f–6W2ävWE&WV—&VE6W'f–6SÄFWfVÆ÷ÖVçD–çf—FF–öäFVÆ—fW'“â‚“°Ğ¢76W'BåG'VR†FVÆ—fW'’åG'”vWEFö¶Vâ†–çf—FF–öä–BÂ÷WBf"Fö¶Vâ’“°Ğ Ğ¢W6–ærf"Æ—7E&W7öç6RÒv—B6Æ–VçBävWD7–æ2‚B"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒö–çf—FF–öç3÷7FGW3ÕVæF–ærgvSÓgvU6—¦SÓ"“°Ğ¢76W'BåG'VR†Æ—7E&W7öç6Rå7FGW46öFRÓÒ‡GG7FGW46öFRäô²ÀĞ¢v—BÆ—7E&W7öç6Rä6öçFVçBå&VD57G&–æt7–æ2‚’“°Ğ¢76W'BäWVÂƒÂv—B&VD'&”ÆVæwF„7–æ2†Æ—7E&W7öç6R’“°Ğ Ğ¢W6–ærf"&W6VæE&W7öç6RÒv—B6Æ–VçBå÷7D4§6öä7–æ2‚B"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒö–çf—FF–öç2÷¶–çf—FF–öä–GÒ÷&W6VæB"ÂæWr²Æ–fWF–ÖTF—2ÒrÒ“°Ğ¢76W'BäWVÂ„‡GG7FGW46öFRäô²Â&W6VæE&W7öç6Rå7FGW46öFR“°Ğ¢76W'BåG'VR†FVÆ—fW'’åG'”vWEFö¶Vâ†–çf—FF–öä–BÂ÷WBf"&W6VçEFö¶Vâ’“°Ğ¢76W'Bäæ÷DWVÂ‡Fö¶VâÂ&W6VçEFö¶Vâ“°Ğ Ğ¢W6–ærf"66WE&W7öç6RÒv—B6Æ–VçBå÷7D4§6öä7–æ2‚"ö’÷ÆFf÷&Òö–çf—FF–öç2ö66WB"ÂæWr²Fö¶VâÒ&W6VçEFö¶VâÒ“°Ğ¢76W'BäWVÂ„‡GG7FGW46öFRäô²Â66WE&W7öç6Rå7FGW46öFR“°Ğ¢W6–ærf"W6W%&W7öç6RÒv—B6Æ–VçBävWD7–æ2‚B"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒ÷W6W'3÷7FGW3Ô7F—fRgvSÓgvU6—¦SÓ"“°Ğ¢76W'BäWVÂ„‡GG7FGW46öFRäô²ÂW6W%&W7öç6Rå7FGW46öFR“°Ğ¢76W'BäWVÂƒÂv—B&VD'&”ÆVæwF„7–æ2‡W6W%&W7öç6R’“°Ğ Ğ¢W6–ærf"6V6öæD–çf—FF–öâÒv—B6Æ–VçBå÷7D4§6öä7–æ2‚B"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒ÷W6W'2ö–çf—FF–öç2"ÂæWpĞ¢°Ğ¢VÖ–ÂÒB'&Wfö¶R×·7Vff—‡ÔW†×ÆRæ6öÒ"ÀĞ¢F—7Æ”æÖRÒ.Ë*Ù¨ÂÈ*ÎÉªÉé Ğ¢Ò“°Ğ¢76W'BåG'VR‡6V6öæD–çf—FF–öâå7FGW46öFRÓÒ‡GG7FGW46öFRä7&VFVBÀĞ¢v—B6V6öæD–çf—FF–öâä6öçFVçBå&VD57G&–æt7–æ2‚’“°Ğ¢f"6V6öæD–çf—FF–öä–BÒv—B&VDwV–D7–æ2‡6V6öæD–çf—FF–öâÂ&–çf—FF–öä–B"“°Ğ¢W6–ærf"&Wfö¶U&W7öç6RÒv—B6Æ–VçBå÷7D7–æ2‚B"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒö–çf—FF–öç2÷·6V6öæD–çf—FF–öä–GÒ÷&Wfö¶R"ÂçVÆÂ“°Ğ¢76W'BäWVÂ„‡GG7FGW46öFRäæô6öçFVçBÂ&Wfö¶U&W7öç6Rå7FGW46öFR“°Ğ¢W6–ærf"&Wfö¶VE&W7öç6RÒv—B6Æ–VçBävWD7–æ2‚B"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒö–çf—FF–öç3÷7FGW3Õ&Wfö¶VB"“°Ğ¢76W'BäWVÂ„‡GG7FGW46öFRäô²Â&Wfö¶VE&W7öç6Rå7FGW46öFR“°Ğ¢76W'BäWVÂƒÂv—B&VD'&”ÆVæwF„7–æ2‡&Wfö¶VE&W7öç6R’“°Ğ Ğ¢W6–ærf"w&öæuFVæçE&W7öç6RÒv—B6Æ–VçBävWD7–æ2‚B"ö’÷ÆFf÷&Ò÷FVæçG2÷´wV–BäæWtwV–B‚—Òö–çf—FF–öç2"“°Ğ¢76W'Bäæ÷DWVÂ„‡GG7FGW46öFRäô²Âw&öæuFVæçE&W7öç6Rå7FGW46öFR“°Ğ¢ĞĞ Ğ¢òòòÇ7VÖÖ'“îÈK«;^ÙYÂv÷&¶W"ÉéÉx^Éy&r'—FW>º[ÂÊÉê^ÙY«:FVæçB«+Ş«8BÉXÉyÈIÂ¸ºNÈ¹ÂÈªNØ«ºjÎ»ŞÙZ¸¸¸ºBãÂ÷7VÖÖ'“àĞ¢´f7EĞĞ¢V&Æ–27–æ2F6²v÷&¶W%&u&W7VÇD‡GG6Öö¶U7F÷&W4æE7G&V×4'—FW2‚Ğ¢°Ğ¢W6–ærf"f7F÷'’ÒæWr”†÷7Df7F÷'’‚“°Ğ¢W6–ærf"6Æ–VçBÒf7F÷'’ä7&VFT6Æ–VçB‚“°Ğ¢6Æ–VçBäFVfVÇE&WVW7D†VFW'2äFB‚%‚ÕFW7BÕ7V&¦V7B"Â'ÆFf÷&ÒÖFÖ–â"“°Ğ¢6Æ–VçBäFVfVÇE&WVW7D†VFW'2äFB‚%‚ÕFW7BÕ&öÆR"Â'ÆFf÷&ÕöFÖ–â"“°Ğ¢f"7Vff—‚ÒwV–BäæWtwV–B‚’åFõ7G&–ær‚$â"•²âã…Ó°Ğ¢W6–ærf"FVæçE&W7öç6RÒv—B6Æ–VçBå÷7D4§6öä7–æ2‚"ö’÷ÆFf÷&Ò÷FVæçG2"ÂæWr²6öFRÒB%$U2×·7Vff—‡Ò"ÂæÖRÒ%v÷&¶W"«+«;ÂFVæçB"Ò“°Ğ¢f"FVæçD–BÒv—B&VD–D7–æ2‡FVæçE&W7öç6R“°Ğ¢76W'BäWVÂ„‡GG7FGW46öFRäæô6öçFVçBÂ†v—B6Æ–VçBå÷7D7–æ2‚B"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒö7F—fFR"ÂçVÆÂ’’å7FGW46öFR“°Ğ¢76W'BäWVÂ„‡GG7FGW46öFRä7&VFVBÂ†v—B6Æ–VçBå÷7D4§6öä7–æ2‚B"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöÖVÖ&W'6†—2"ÂæWr²7V&¦V7D–BÒ'&W7VÇBÖFÖ–â"Â&öÆRÒ$FÖ–æ—7G&F÷""Ò’’å7FGW46öFR“°Ğ Ğ¢f"F6´–BÒwV–BäæWtwV–B‚“°Ğ¢W6–ær‡f"66÷RÒf7F÷'’å6W'f–6W2ä7&VFU66÷R‚’Ğ¢°Ğ¢f"F"Ò66÷Rå6W'f–6U&÷f–FW"ävWE&WV—&VE6W'f–6SÅv÷&¶W$F$6öçFW‡Câ‚“°Ğ¢f"&W÷6—F÷'’ÒæWrv÷&¶W%F6µ&W÷6—F÷'’†F"“°Ğ¢f"F6²Òv÷&¶W%F6²ä7&VFR‡FVæçD–BÂ&–çFVw&F–öâç&r×&W7VÇB"ÂB'&r×·7Vff—‡Ò"Â'–ÆöC¢ò÷&r"ÂFFUF–ÖTöfg6WBåWF4æ÷r“°Ğ¢F"åv÷&¶W%F6·2äFB‡F6²“°Ğ¢v—BF"å6fT6†ævW47–æ2‚“°Ğ¢f"ÆV6T–BÒwV–BäæWtwV–B‚“°Ğ¢f"7V—&VBÒv—B&W÷6—F÷'’åG'”7V—&TÆV6T7–æ2‡FVæçD–BÂF6²ä–BÂ&–çFVw&F–öâ×v÷&¶W""ÂÆV6T–BÂFFUF–ÖTöfg6WBåWF4æ÷rÂFFUF–ÖTöfg6WBåWF4æ÷räFDÖ–çWFW2ƒR’“°Ğ¢76W'Bäæ÷DçVÆÂ†7V—&VB“°Ğ¢76W'BåG'VR†v—B&W÷6—F÷'’åG'•7F'D7–æ2‡FVæçD–BÂF6²ä–BÂÆV6T–BÂ7V—&VBäfVæ6–æuFö¶VâÂFFUF–ÖTöfg6WBåWF4æ÷r’“°Ğ¢76W'BåG'VR†v—B&W÷6—F÷'’åG'”6ö×ÆWFT7–æ2‡FVæçD–BÂF6²ä–BÂÆV6T–BÂ7V—&VBäfVæ6–æuFö¶VâÂFFUF–ÖTöfg6WBåWF4æ÷r’“°Ğ¢F6´–BÒF6²ä–C°Ğ¢ĞĞ Ğ¢6Æ–VçBäFVfVÇE&WVW7D†VFW'2å&VÖ÷fR‚%‚ÕFW7BÕ7V&¦V7B"“°Ğ¢6Æ–VçBäFVfVÇE&WVW7D†VFW'2å&VÖ÷fR‚%‚ÕFW7BÕ&öÆR"“°Ğ¢6Æ–VçBäFVfVÇE&WVW7D†VFW'2äFB‚%‚ÕFW7BÕ7V&¦V7B"Â'&W7VÇBÖFÖ–â"“°Ğ¢6Æ–VçBäFVfVÇE&WVW7D†VFW'2äFB‚%‚ÕFVæçBÔ–B"ÂFVæçD–BåFõ7G&–ær‚’“°Ğ¢W6–ærf"&öG’ÒæWr'—FT'&”6öçFVçB„Væ6öF–æråUDc‚ävWD'—FW2‚$TDâ&r&W7VÇB"’“°Ğ¢&öG’ä†VFW'2ä6öçFVçEG—RÒæWrvÆö&Ã£¥7—7FVÒäæWBä‡GGä†VFW'2äÖVF–G—T†VFW%fÇVR‚'FW‡B÷Æ–â"“°Ğ¢W6–ærf"7F÷&U&W7öç6RÒv—B6Æ–VçBåWD7–æ2‚B"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒ÷v÷&¶W"÷F6·2÷·F6´–GÒ÷&W7VÇB÷&r"Â&öG’“°Ğ¢76W'BäWVÂ„‡GG7FGW46öFRäô²Â7F÷&U&W7öç6Rå7FGW46öFR“°Ğ Ğ¢W6–ærf"ÖWFFF&W7öç6RÒv—B6Æ–VçBävWD7–æ2‚B"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒ÷v÷&¶W"÷F6·2÷·F6´–GÒ÷&W7VÇB"“°Ğ¢76W'BäWVÂ„‡GG7FGW46öFRäô²ÂÖWFFF&W7öç6Rå7FGW46öFR“°Ğ¢W6–ærf"&u&W7öç6RÒv—B6Æ–VçBävWD7–æ2‚B"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒ÷v÷&¶W"÷F6·2÷·F6´–GÒ÷&W7VÇB÷&r"“°Ğ¢76W'BäWVÂ„‡GG7FGW46öFRäô²Â&u&W7öç6Rå7FGW46öFR“°Ğ¢76W'BäWVÂ‚$TDâ&r&W7VÇB"ÂVæ6öF–æråUDc‚ävWE7G&–ær†v—B&u&W7öç6Rä6öçFVçBå&VD4'—FT'&”7–æ2‚’’“°Ğ¢76W'BäWVÂ‚'FW‡B÷Æ–â"Â&u&W7öç6Rä6öçFVçBä†VFW'2ä6öçFVçEG—SòäÖVF–G—R“°Ğ Ğ¢W6–ærf"w&öæuFVæçE&W7öç6RÒv—B6Æ–VçBävWD7–æ2‚B"ö’÷ÆFf÷&Ò÷FVæçG2÷´wV–BäæWtwV–B‚—Ò÷v÷&¶W"÷F6·2÷·F6´–GÒ÷&W7VÇB÷&r"“°Ğ¢76W'Bäæ÷DWVÂ„‡GG7FGW46öFRäô²Âw&öæuFVæçE&W7öç6Rå7FGW46öFR“°Ğ¢ĞĞ Ğ¢´f7EĞĞ¢V&Æ–2fö–Bf7F÷&–W5W6U6W&FTFF&6W4&Vf÷&U6W'f–6U&Vv—7G&F–öâ‚Ğ¢°Ğ¢W6–ærf"f—'7BÒæWr”†÷7Df7F÷'’‚“°Ğ¢W6–ærf"6V6öæBÒæWr”†÷7Df7F÷'’‚“°Ğ¢W6–ærf"f—'7D6Æ–VçBÒf—'7Bä7&VFT6Æ–VçB‚“°Ğ¢W6–ærf"6V6öæD6Æ–VçBÒ6V6öæBä7&VFT6Æ–VçB‚“°Ğ¢W6–ærf"f—'7E66÷RÒf—'7Bå6W'f–6W2ä7&VFU66÷R‚“°Ğ¢W6–ærf"6V6öæE66÷RÒ6V6öæBå6W'f–6W2ä7&VFU66÷R‚“°Ğ Ğ¢f"f—'7EF‡2ÒFF&6UF‡2†f—'7E66÷Rå6W'f–6U&÷f–FW"“°Ğ¢f"6V6öæEF‡2ÒFF&6UF‡2‡6V6öæE66÷Rå6W'f–6U&÷f–FW"“°Ğ¢76W'BäWVÂƒ2Âf—'7EF‡2äF—7F–æ7B…7G&–æt6ö×&W"ä÷&F–æÄ–væ÷&T66R’ä6÷VçB‚’“°Ğ¢76W'BäV×G’†f—'7EF‡2ä–çFW'6V7B‡6V6öæEF‡2Â7G&–æt6ö×&W"ä÷&F–æÄ–væ÷&T66R’“°Ğ¢76W'BäÆÂ†f—'7EF‡2ä6öæ6B‡6V6öæEF‡2’ÂF‚ÓàĞ¢76W'BäWVÂ…F‚ävWDgVÆÅF‚…F‚ävWEFV×F‚‚’’åG&–ÔVæB…F‚äF—&V7F÷'•6W&F÷$6†"’ÀĞ¢F‚ävWDF—&V7F÷'”æÖR…F‚ävWDgVÆÅF‚‡F‚’’’“°Ğ Ğ¢7FF–27G&–æuµÒFF&6UF‡2„•6W'f–6U&÷f–FW"6W'f–6W2’ÓàĞ¢°Ğ¢6W'f–6W2ävWE&WV—&VE6W'f–6SÅÆFf÷&ÔF$6öçFW‡Câ‚’äFF&6RävWDF$6öææV7F–öâ‚’äFF6÷W&6RÀĞ¢6W'f–6W2ävWE&WV—&VE6W'f–6SÅv÷&¶W$F$6öçFW‡Câ‚’äFF&6RävWDF$6öææV7F–öâ‚’äFF6÷W&6RÀĞ¢6W'f–6W2ävWE&WV—&VE6W'f–6SÄFF6WDF$6öçFW‡Câ‚’äFF&6RävWDF$6öææV7F–öâ‚’äFF6÷W&6PĞ¢Ó°Ğ¢ĞĞ Ğ¢´f7EĞĞ¢V&Æ–27–æ2F6²÷Vä”Fö7VÖVçD6öçF–ç5ÆFf÷&Õ&÷f—6–öæ–æu&÷WFW2‚Ğ¢°Ğ¢W6–ærf"f7F÷'’ÒæWr”†÷7Df7F÷'’‚“°Ğ¢W6–ærf"6Æ–VçBÒf7F÷'’ä7&VFT6Æ–VçB‚“°Ğ¢W6–ærf"&W7öç6RÒv—B6Æ–VçBävWD7–æ2‚"ö÷Væ’÷cæ§6öâ"“°Ğ Ğ¢76W'BäWVÂ„‡GG7FGW46öFRäô²Â&W7öç6Rå7FGW46öFR“°Ğ¢f"Fö7VÖVçBÒv—B&W7öç6Rä6öçFVçBå&VD57G&–æt7–æ2‚“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷&W6÷W&6W2"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷öÆ–6–W2"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöWF†÷&—¦F–öâ×öÆ–6–W2"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöWF†÷&—¦F–öâ×öÆ–6–W2÷·öÆ–7”–GÒ"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöWF†÷&—¦F–öâ×öÆ–6–W2÷·öÆ–7”–GÒöVæ&ÆVB"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒ÷7F÷&vR×V÷F×öÆ–6–W2"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒ÷7F÷&vR×V÷F×öÆ–6–W2÷·öÆ–7”–GÒ"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒ÷7F÷&vR×V÷F×öÆ–6–W2÷·öÆ–7”–GÒö†—7F÷'’"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒ÷7F÷&vR×V÷F×öÆ–6–W2÷·öÆ–7”–GÒöVæ&ÆVB"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöWF†÷&—¦F–öâÖVF—B"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöWF†÷&—¦F–öâÖVF—Bö–çFVw&—G’"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöWF†÷&—¦F–öâÖVF—Bö–çFVw&—G’÷fW&–g’"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöWF†÷&—¦F–öâÖVF—Bö&6†—fW2"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöWF†÷&—¦F–öâÖVF—Bö&6†—fW2÷¶&6†—fT–GÒ"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöWF†÷&—¦F–öâÖVF—Bö&6†—fW2÷¶&6†—fT–GÒ÷fW&–g’"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöWF†÷&—¦F–öâÖVF—B÷&WFVçF–öâ"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöWF†÷&—¦F–öâÖVF—Bö&6†—fRÖ¦ö'2"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöWF†÷&—¦F–öâÖVF—Bö&6†—fR×66†VGVÆR"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöWF†÷&—¦F–öâÖVF—Bö&6†—fRÖ¦ö'2÷¶¦ö$–GÒ"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöWF†÷&—¦F–öâÖVF—Bö&6†—fRÖ¦ö'2÷¶¦ö$–GÒ÷&WG'’"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöWF†÷&—¦F–öâÖVF—Bö&6†—fRÖ¦ö'2÷¶¦ö$–GÒ÷fW&–g’"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöFF6WG2"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöFF6WG2÷¶FF6WD–GÒ÷66†VÖ2"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöFF6WG2÷¶FF6WD–GÒ÷66†VÖ2öF–fb"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöFF6WG2÷¶FF6WD–GÒ÷66†VÖ2÷·fW'6–öçÒ÷&öÆÆ&6²"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöFF6WG2÷¶FF6WD–GÒö&6†—fR"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöFF6WG2÷¶FF6WD–GÒ÷&W7F÷&R"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöFF6WG2÷¶FF6WD–GÒ÷7F÷&vR÷&W6WB"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöFF6WG2÷¶FF6WD–GÒö6öçFVçB"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöFF6WG2÷¶FF6WD–GÒ÷W6vR"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöFF6WG2÷¶FF6WD–GÒö7F—fFR"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöFF6WG2÷fÆ–FF–öâ×&öf–ÆW2"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöFF6WG2÷fÆ–FF–öâ×&öf–ÆW2÷·&öf–ÆT–GÒ÷&Wf—6–öç2"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöFF6WG2÷fÆ–FF–öâ×&öf–ÆW2÷·&öf–ÆT–GÒ"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöFF6WG2÷fÆ–FF–öç2÷¶W†V7WF–öä–GÒ"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöFF6WG2÷fÆ–FF–öç2÷¶W†V7WF–öä–GÒöFWF–Ç2"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒ÷7F÷&vR×W6vR"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒ÷7F÷&vR×W6vRö†—7F÷'’"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒ÷7F÷&vR×W6vR÷V÷FÖWfVçG2"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒ÷v÷&¶W"÷F6·2"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒ÷v÷&¶W"÷F6·2÷·F6´–GÒ"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒ÷W6W'2÷·W6W$–GÒ÷7FGW2"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒ÷v÷&¶W"÷F6·2÷·F6´–GÒ÷&W7VÇB"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒ÷v÷&¶W"÷F6·2÷·F6´–GÒö6æ6VÂ"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒ÷v÷&¶W"÷F6·2÷·F6´–GÒ÷&WG'’"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒ÷v÷&¶W"öFVBÖÆWGFW'2"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒ÷v÷&¶W"öFVBÖÆWGFW'2÷·F6´–GÒ÷&WÆ’"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒ÷v÷&¶W"öFVÆ—fW&–W2"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒ÷v÷&¶W"öFVÆ—fW&–W2÷¶FVÆ—fW'”–GÒ"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒö÷&væ—¦F–öç2÷¶÷&væ—¦F–öä–GÒöÖVÖ&W'6†—2"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒö÷&væ—¦F–öç2÷¶÷&væ—¦F–öä–GÒ÷&ö¦V7G2÷·&ö¦V7D–GÒöÖVÖ&W'6†—2"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö†VÇF‚"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚"ö†VÇF‚öFF&6R"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚%Â$&V&W%Â""ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚%‚ÕFVæçBÔ–B"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚%‚Õ&WVW7BÔ–B"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚$–FV×÷FVæ7’Ô¶W’"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ¢76W'Bä6öçF–ç2‚%&WÆ’Õ&WVW7BÔ–B"ÂFö7VÖVçBÂ7G&–æt6ö×&—6öâä÷&F–æÂ“°Ğ Ğ¢W6–ærf"÷Vä”§6öâÒ§6öäFö7VÖVçBå'6R†Fö7VÖVçB“°Ğ¢76W'D&V&W%6V7W&—G”æEFVæçD†VFW"†÷Vä”§6öâå&ö÷DVÆVÖVçBÀĞ¢"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöFF6WG2÷¶FF6WD–GÒ"Â&vWB"Â&WV—&VEFVæçD†VFW#¢G'VR“°Ğ¢76W'D&V&W%6V7W&—G”æEFVæçD†VFW"†÷Vä”§6öâå&ö÷DVÆVÖVçBÀĞ¢"ö’÷ÆFf÷&Ò÷&W6÷W&6W2"Â'÷7B"Â&WV—&VEFVæçD†VFW#¢G'VR“°Ğ¢76W'D&V&W%6V7W&—G”æEFVæçD†VFW"†÷Vä”§6öâå&ö÷DVÆVÖVçBÀĞ¢"ö’÷ÆFf÷&Ò÷FVæçG2öÖ–æR"Â&vWB"Â&WV—&VEFVæçD†VFW#¢fÇ6R“°Ğ¢76W'D&V&W%6V7W&—G”æEFVæçD†VFW"†÷Vä”§6öâå&ö÷DVÆVÖVçBÀĞ¢"ö’÷ÆFf÷&Ò÷FVæçG2"Â'÷7B"Â&WV—&VEFVæçD†VFW#¢fÇ6R“°Ğ¢76W'D&V&W%6V7W&—G”æEFVæçD†VFW"†÷Vä”§6öâå&ö÷DVÆVÖVçBÀĞ¢"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒö7F—fFR"Â'÷7B"Â&WV—&VEFVæçD†VFW#¢fÇ6R“°Ğ¢76W'D&V&W%6V7W&—G”æEFVæçD†VFW"†÷Vä”§6öâå&ö÷DVÆVÖVçBÀĞ¢"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöÖVÖ&W'6†—2"Â'÷7B"Â&WV—&VEFVæçD†VFW#¢fÇ6R“°Ğ¢76W'E&WV—&VD†VFW"†÷Vä”§6öâå&ö÷DVÆVÖVçBÂ"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöFF6WG2÷¶FF6WD–GÒ÷fÆ–FF–öç2"Â'÷7B"Â$–FV×÷FVæ7’Ô¶W’"“°Ğ¢76W'E&WV—&VD†VFW"†÷Vä”§6öâå&ö÷DVÆVÖVçBÂ"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒ÷v÷&¶W"÷F6·2"Â'÷7B"Â$–FV×÷FVæ7’Ô¶W’"“°Ğ¢76W'E&WV—&VD†VFW"†÷Vä”§6öâå&ö÷DVÆVÖVçBÂ"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒ÷v÷&¶W"öFVÆ—fW&–W2"Â'÷7B"Â$–FV×÷FVæ7’Ô¶W’"“°Ğ¢76W'E&WV—&VD†VFW"†÷Vä”§6öâå&ö÷DVÆVÖVçBÂ"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒ÷v÷&¶W"öFVBÖÆWGFW'2÷·F6´–GÒ÷&WÆ’"Â'÷7B"Â%&WÆ’Õ&WVW7BÔ–B"“°Ğ¢76W'D&V&W%6V7W&—G”æEFVæçD†VFW"†÷Vä”§6öâå&ö÷DVÆVÖVçBÀĞ¢"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒöFF6WG2÷fÆ–FF–öç2÷¶W†V7WF–öä–GÒöFWF–Ç2"Â&vWB"Â&WV—&VEFVæçD†VFW#¢G'VR“°Ğ¢76W'D&V&W%6V7W&—G”æEFVæçD†VFW"†÷Vä”§6öâå&ö÷DVÆVÖVçBÀĞ¢"ö’÷ÆFf÷&Ò÷FVæçG2÷·FVæçD–GÒ÷v÷&¶W"öFVÆ—fW&–W2÷¶FVÆ—fW'”–GÒ"Â&vWB"Â&WV—&VEFVæçD†VFW#¢G'VR“°Ğ¢f"†VÇF…&W7öç6T†VFW'2Ò÷Vä”§6öâå&ö÷DVÆVÖVç@Ğ¢ävWE&÷W'G’‚'F‡2"Ğ¢ävWE&÷W'G’‚"ö†VÇF‚"Ğ¢ävWE&÷W'G’‚&vWB"Ğ¢ävWE&÷W'G’‚'&W7öç6W2"Ğ¢ävWE&÷W'G’‚##"Ğ¢ävWE&÷W'G’‚&†VFW'2"“°Ğ¢76W'BåG'VR††VÇF…&W7öç6T†VFW'2åG'”vWE&÷W'G’‚%‚Õ&WVW7BÔ–B"Â÷WBò’“°Ğ Ğ¢7FF–2fö–B76W'E&WV—&VD†VFW"„§6öäVÆVÖVçBFö7VÖVçBÂ7G&–ærF‚Â7G&–ærÖWF†öBÂ7G&–æræÖRĞ¢°Ğ¢f"÷W&F–öâÒFö7VÖVçBävWE&÷W'G’‚'F‡2"’ävWE&÷W'G’‡F‚’ävWE&÷W'G’†ÖWF†öB“°Ğ¢f"†VFW"Ò76W'Bå6–ævÆR†÷W&F–öâävWE&÷W'G’‚'&ÖWFW'2"’äVçVÖW&FT'&’‚’Â&ÖWFW"ÓàĞ¢7G&–æräWVÇ2‡&ÖWFW"ävWE&÷W'G’‚&æÖR"’ävWE7G&–ær‚’ÂæÖRÂ7G&–æt6ö×&—6öâä÷&F–æÂĞ¢bb&ÖWFW"ävWE&÷W'G’‚&–â"’ävWE7G&–ær‚’ÓÒ&†VFW" Ğ¢bb&ÖWFW"ävWE&÷W'G’‚'&WV—&VB"’ävWD&ööÆVâ‚’“°Ğ¢–b†æÖRÓÒ$–FV×÷FVæ7’Ô¶W’"Ğ¢°Ğ¢f"66†VÖÒ†VFW"ävWE&÷W'G’‚'66†VÖ"“°Ğ¢76W'BäWVÂƒÂ66†VÖävWE&÷W'G’‚&Ö–äÆVæwF‚"’ävWD–çC3"‚’“°Ğ¢76W'BäWVÂƒ#Â66†VÖävWE&÷W'G’‚&Ö„ÆVæwF‚"’ävWD–çC3"‚’“°Ğ¢ĞĞ¢VÇ6R–b†æÖRÓÒ%&WÆ’Õ&WVW7BÔ–B"Ğ¢°Ğ¢76W'BäWVÂ‚'WV–B"Â†VFW"ävWE&÷W'G’‚'66†VÖ"’ävWE&÷W'G’‚&f÷&ÖB"’ävWE7G&–ær‚’“°Ğ¢ĞĞ¢ĞĞ Ğ¢7FF–2fö–B76W'D&V&W%6V7W&—G”æEFVæçD†VFW"€Ğ¢§6öäVÆVÖVçBFö7VÖVçBÂ7G&–ærF‚Â7G&–ærÖWF†öBÂ&ööÂ&WV—&VEFVæçD†VFW"Ğ¢°Ğ¢f"÷W&F–öâÒFö7VÖVçBävWE&÷W'G’‚'F‡2"’ävWE&÷W'G’‡F‚’ävWE&÷W'G’†ÖWF†öB“°Ğ¢76W'Bä6öçF–ç2†÷W&F–öâävWE&÷W'G’‚'6V7W&—G’"’äVçVÖW&FT'&’‚’Â&WV—&VÖVçBÓàĞ¢&WV—&VÖVçBåG'”vWE&÷W'G’‚$&V&W""Â÷WBò’“°Ğ¢f"FVæçD†VFW"Ò76W'Bå6–ævÆR†÷W&F–öâävWE&÷W'G’‚'&ÖWFW'2"’äVçVÖW&FT'&’‚’Â&ÖWFW"ÓàĞ¢7G&–æräWVÇ2‡&ÖWFW"ävWE&÷W'G’‚&æÖR"’ävWE7G&–ær‚’Â%‚ÕFVæçBÔ–B"Â7G&–æt6ö×&—6öâä÷&F–æÂĞ¢bb&ÖWFW"ävWE&÷W'G’‚&–â"’ävWE7G&–ær‚’ÓÒ&†VFW""“°Ğ¢f"7GVÅ&WV—&VBÒFVæçD†VFW"åG'”vWE&÷W'G’‚'&WV—&VB"Â÷WBf"&WV—&VBĞ¢bb&WV—&VBävWD&ööÆVâ‚“°Ğ¢76W'BäWVÂ‡&WV—&VEFVæçD†VFW"Â7GVÅ&WV—&VB“°Ğ¢ĞĞ¢ĞĞ Ğ¢òòòÇ7VÖÖ'“ä’†÷7N«È*ÎÉªÙY¸©B¸JB«	ÎÉÙ‚5Æ—FR¸ÛÉÛNØK»*ÉÛNÈªNº[Â»Éx^ÙY«:È8‚«+ŞºÎÉyÈIÂ»;^É¹ÙZÈ‰‚Éè¸©NÊx«(ÊiŞÙZ¸¸¸ºBãÂ÷7VÖÖ'“àĞ¢òòòÇ&VÖ&·3àĞ¢òòò«	Î»	ÂÙ™«+ŞÉÙ‚ÆFf÷&Ü+uv÷&¶W,+tFF6WBº™NØ8¸ÛÉÛNØK+tFF6WBËÙØYËŠ¸ÛÉÛNØK»*ÉÛNÈªNº[Â««»Éx^ÙZ¸¸¸ºBàĞ¢òòò»ÉxRÊBtÎÉØBÊ	^ºjÎÙY«:ºËN«+ÈKÉØBÙ™^ÉÛÙYÂ¸ºNÉØÂÂ»ÉxRØÈÎÉÛÎÉØB»8N¸øB»;^É¹«+ŞºÎÉy»;^È*ÎÙYÉzÂ¸ºNÈ¹ÂºËN«+ÈK«;ÂØXÎÉÛN»‰BÊNÉêÎº[ÂÙ™^ÉÛÙZ¸¸¸ºBàĞ¢òòòÉÛB«(ÊiŞÉØÉ«NÉˆ¸ÛÉÛNØK»*ÉÛNÈªB«;^«ˆÉé¸)‚É›»h»ÉxRÊÉê^ÈhÎÉÙ‚«8NÉ[ŞÉØB¸ÈÈºÙYÊxÉX®È«^¸¸¸ºBàĞ¢òòòÂ÷&VÖ&·3àĞ¢´f7EĞĞ¢V&Æ–27–æ2F6²Æö6Å7Æ—FT&6·WæE&W7F÷&T6÷fW'4ÆÄ†÷7DFF&6W2‚Ğ¢°Ğ¢f"&6·W&ö÷BÒF‚ä6öÖ&–æR…F‚ävWEFV×F‚‚’ÂB&VFâ×FVç6÷"Ö&6·W×&W7F÷&R×´wV–BäæWtwV–B‚“¤çÒ"“°Ğ¢F—&V7F÷'’ä7&VFTF—&V7F÷'’†&6·W&ö÷B“°Ğ Ğ¢G'Ğ¢°Ğ¢W6–ær‡f"f7F÷'’ÒæWr”†÷7Df7F÷'’‚’Ğ¢W6–ær‡f"6Æ–VçBÒf7F÷'’ä7&VFT6Æ–VçB‚’Ğ¢°Ğ¢W6–ærf"†VÇF‚Òv—B6Æ–VçBävWD7–æ2‚"ö†VÇF‚öFF&6R"“°Ğ¢76W'BäWVÂ„‡GG7FGW46öFRäô²Â†VÇF‚å7FGW46öFR“°Ğ Ğ¢v—BW6–ær‡f"66÷RÒf7F÷'’å6W'f–6W2ä7&VFT7–æ566÷R‚’Ğ¢°Ğ¢f"7F÷&vTFFW"Ò66÷Rå6W'f–6U&÷f–FW"ävWE&WV—&VE6W'f–6SÄ”FF6WE7F÷&vTFFW#â‚“°Ğ¢f"ÆÆö6F–öâÒæWrFF6WE7F÷&vTÆÆö6F–öâ€Ğ¢æWrTDâåFVç6÷"äFF6WBäFöÖ–âäÖöFVÂäFF6WD–B„wV–BäæWtwV–B‚’’ÀĞ¢æWrTDâåFVç6÷"äFF6WBäFöÖ–âäÖöFVÂäFF6WE66÷R„wV–BäæWtwV–B‚’ÂwV–BäæWtwV–B‚’ÂwV–BäæWtwV–B‚’’“°Ğ¢f"&VfW&Væ6RÒv—B7F÷&vTFFW"äÆÆö6FT7–æ2†ÆÆö6F–öâ“°Ğ¢v—BW6–ærf"6öçFVçBÒæWrÖVÖ÷'•7G&VÒ‚&&6·W×&W7F÷&RÖÖ&¶W"'S‚åFô'&’‚’“°Ğ¢v—B7F÷&vTFFW"åw&—FT7–æ2€Ğ¢ÆÆö6F–öâÀĞ¢&VfW&Væ6RÀĞ¢6öçFVçBÀĞ¢æWrFF6WE7F÷&vUV÷FöÆ–7’†çVÆÂÂçVÆÂÂçVÆÂÂçVÆÂ’“°Ğ¢ĞĞ Ğ¢f"FF&6W2ÒæWuµĞĞ¢°Ğ¢„æÖS¢'ÆFf÷&Ò"ÂFƒ¢f7F÷'’ä6öæf–wW&VDFF&6W5³Ò’ÀĞ¢„æÖS¢'v÷&¶W""ÂFƒ¢f7F÷'’ä6öæf–wW&VDFF&6W5³Ò’ÀĞ¢„æÖS¢&FF6WB"ÂFƒ¢f7F÷'’ä6öæf–wW&VDFF&6W5³%Ò’ÀĞ¢„æÖS¢&FF6WBÖ6öçFVçB"ÂFƒ¢f7F÷'’ä6öæf–wW&VDFF&6W5³5ÒĞ¢Ó°Ğ Ğ¢f÷&V6‚‡f"FF&6R–âFF&6W2Ğ¢°Ğ¢f"&6·WF‚ÒF‚ä6öÖ&–æR†&6·W&ö÷BÂFF&6RäæÖR²"æ&6·WæF""“°Ğ¢f"&W7F÷&VEF‚ÒF‚ä6öÖ&–æR†&6·W&ö÷BÂFF&6RäæÖR²"ç&W7F÷&VBæF""“°Ğ¢v—B&6·W7Æ—FT7–æ2†FF&6RåF‚Â&6·WF‚“°Ğ¢f–ÆRä6÷’†&6·WF‚Â&W7F÷&VEF‚Â÷fW'w&—FS¢G'VR“°Ğ Ğ¢76W'BåG'VR„f–ÆRäW†—7G2†&6·WF‚’“°Ğ¢76W'BåG'VR„f–ÆRäW†—7G2‡&W7F÷&VEF‚’“°Ğ¢76W'BåG'VR†v—B—4†VÇF‡•7Æ—FTFF&6T7–æ2‡&W7F÷&VEF‚’“°Ğ¢ĞĞ Ğ¢v—BW6–ærf"&W7F÷&VD6öçFVçBÒæWr7Æ—FT6öææV7F–öâ€Ğ¢B$FF6÷W&6S×µF‚ä6öÖ&–æR†&6·W&ö÷BÂ&FF6WBÖ6öçFVçBç&W7F÷&VBæF""—ÓµööÆ–æsÔfÇ6R"“°Ğ¢v—B&W7F÷&VD6öçFVçBä÷Vä7–æ2‚“°Ğ¢v—BW6–ærf"6öçFVçD6öÖÖæBÒ&W7F÷&VD6öçFVçBä7&VFT6öÖÖæB‚“°Ğ¢6öçFVçD6öÖÖæBä6öÖÖæEFW‡BÒ%4TÄT5B4õTåB‚¢’e$ôÒFF6WD6öçFVçBt„U$R6öçFVçBÒF6öçFVçC²#°Ğ¢6öçFVçD6öÖÖæBå&ÖWFW'2äFEv—F…fÇVR‚"F6öçFVçB"Â&&6·W×&W7F÷&RÖÖ&¶W"'S‚åFô'&’‚’“°Ğ¢76W'BäWVÂƒÂÂ†Æöær’†v—B6öçFVçD6öÖÖæBäW†V7WFU66Æ$7–æ2‚’óòÂ’“°Ğ¢ĞĞ Ğ¢76W'BäWVÂƒ‚ÂF—&V7F÷'’ävWDf–ÆW2†&6·W&ö÷BÂ"¢æF""’äÆVæwF‚“°Ğ¢ĞĞ¢f–æÆÇĞ¢°Ğ¢–b„F—&V7F÷'’äW†—7G2†&6·W&ö÷B’Ğ¢F—&V7F÷'’äFVÆWFR†&6·W&ö÷BÂ&V7W'6—fS¢G'VR“°Ğ¢ĞĞ¢ĞĞ Ğ¢òòòÇ7VÖÖ'“å5Æ—FRÉ¹»;ÉÙ‚tÂ»8«+ŞÉØBÊ	^ºjÎÙY«:ºËN«+ÈKÉÛBÙ™^ÉÛ¹	Â»ÉxRØÈÎÉÛÎÉØBÈ9ŞÈKÙZ¸¸¸ºBãÂ÷7VÖÖ'“àĞ¢&—fFR7FF–27–æ2F6²&6·W7Æ—FT7–æ2‡7G&–ær6÷W&6UF‚Â7G&–ær&6·WF‚Ğ¢°Ğ¢v—BW6–ærf"6öææV7F–öâÒæWr7Æ—FT6öææV7F–öâ‚B$FF6ıº×İ-¢G§²ÚîÆ­yßn);
+extern alias workerhost;
+
+using System.Net;
+using System.Net.Http.Json;
+using System.Text.Json;
+using System.Text;
+using Microsoft.AspNetCore.Authentication;
+using Microsoft.AspNetCore.Hosting;
+using Microsoft.AspNetCore.Mvc.Testing;
+using Microsoft.AspNetCore.TestHost;
+using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.Hosting;
+using Microsoft.Data.Sqlite;
+using Xunit;
+using EDAN.Tensor.DataSet.Application.Abstractions;
+using EDAN.Tensor.DataSet.Application.Validation;
+using EDAN.Tensor.Worker.Application.Abstractions;
+using EDAN.Tensor.Worker.Application.Execution;
+using EDAN.Tensor.Worker.Domain.Model;
+using EDAN.Tensor.Worker.Infrastructure.Persistence;
+using DataSetValidationTaskHandler = workerhost::EDAN.Tensor.WorkerHost.Handlers.DataSetValidationTaskHandler;
+using EDAN.Tensor.Platform.Domain.Model;
+using EDAN.Tensor.Platform.Infrastructure.Persistence;
+using EDAN.Tensor.Platform.Infrastructure.Invitations;
+using EDAN.Tensor.DataSet.Infrastructure.Persistence;
+using EDAN.Tensor.DataSet.Infrastructure.Validation;
+using EDAN.Tensor.HostServices.Services;
+using Microsoft.EntityFrameworkCore;
+
+namespace EDAN.Tensor.ApiHost.IntegrationTests;
+
+/// <summary>API Hostì˜ OpenAPI, ë‹¤ì¤‘ Tenant ì†Œì† ë° ë°ì´í„° ê¸°ë°˜ ê¶Œí•œ ê²½ê³„ë¥¼ ê²€ì¦í•©ë‹ˆë‹¤.</summary>
+public sealed class PlatformApiIntegrationTests
+{
+    [Fact]
+    public async Task VersionedModuleEndpointsExposeContractFirstRoutesAndTenantBoundary()
+    {
+        using var factory = new ApiHostFactory();
+        using var client = factory.CreateClient();
+        client.DefaultRequestHeaders.Add("X-Test-Subject", "module-admin");
+        client.DefaultRequestHeaders.Add("X-Test-Role", "platform_admin");
+        var suffix = Guid.NewGuid().ToString("N")[..8];
+        using var tenantResponse = await client.PostAsJsonAsync("/api/platform/tenants", new { code = $"MOD-{suffix}", name = "Module test tenant" });
+        Assert.Equal(HttpStatusCode.Created, tenantResponse.StatusCode);
+        var tenantId = await ReadIdAsync(tenantResponse);
+        Assert.Equal(HttpStatusCode.NoContent, (await client.PostAsync($"/api/platform/tenants/{tenantId}/activate", null)).StatusCode);
+        Assert.Equal(HttpStatusCode.Created, (await client.PostAsJsonAsync($"/api/platform/tenants/{tenantId}/memberships", new { subjectId = "module-admin", role = "Administrator" })).StatusCode);
+        client.DefaultRequestHeaders.Remove("X-Test-Role");
+        client.DefaultRequestHeaders.Add("X-Test-Role", "tenant_member");
+        client.DefaultRequestHeaders.Remove("X-Test-Subject");
+        client.DefaultRequestHeaders.Add("X-Test-Subject", "module-admin");
+        client.DefaultRequestHeaders.Add("X-Tenant-Id", tenantId.ToString());
+
+        using var menu = await client.PostAsJsonAsync($"/api/v1/system/menus?tenantId={tenantId:D}", new
+        {
+            code = "HOME", name = "Home", path = "/home", isEnabled = true
+        });
+        Assert.Equal(HttpStatusCode.Created, menu.StatusCode);
+
+        using var codes = await client.GetAsync($"/api/v1/master/codes?tenantId={tenantId:D}&page=1&pageSize=10");
+        Assert.Equal(HttpStatusCode.OK, codes.StatusCode);
+
+        using var work = await client.PostAsJsonAsync($"/api/v1/business/work-items?tenantId={tenantId:D}", new
+        {
+            workType = "ORDER", referenceNo = "ORD-001"
+        });
+        Assert.Equal(HttpStatusCode.Created, work.StatusCode);
+
+        using var mismatch = await client.GetAsync($"/api/v1/system/menus?tenantId={Guid.NewGuid():D}");
+        Assert.Equal(HttpStatusCode.BadRequest, mismatch.StatusCode);
+
+        client.DefaultRequestHeaders.Remove("X-Tenant-Id");
+        client.DefaultRequestHeaders.Add("X-Tenant-Id", Guid.NewGuid().ToString("D"));
+        using var mismatchedHeader = await client.GetAsync($"/api/v1/system/menus?tenantId={tenantId:D}");
+        Assert.Equal(HttpStatusCode.BadRequest, mismatchedHeader.StatusCode);
+        Assert.Equal("tenant.context_mismatch", await ReadErrorCodeAsync(mismatchedHeader));
+    }
+
+    /// <summary>ì´ˆëŒ€ ìƒì„±Â·ì¡°íšŒÂ·ì¬ì „ì†¡Â·ìˆ˜ë½ê³¼ Tenant ê´€ë¦¬ì ê²½ê³„ë¥¼ ì‹¤ì œ HTTP ìš”ì²­ìœ¼ë¡œ ê²€ì¦í•©ë‹ˆë‹¤.</summary>
+    [Fact]
+    public async Task InvitationHttpSmokeCoversTokenLifecycleAndTenantBoundary()
+    {
+        using var factory = new ApiHostFactory();
+        using var client = factory.CreateClient();
+        client.DefaultRequestHeaders.Add("X-Test-Subject", "platform-admin");
+        client.DefaultRequestHeaders.Add("X-Test-Role", "platform_admin");
+        var suffix = Guid.NewGuid().ToString("N")[..8];
+
+        using var tenantResponse = await client.PostAsJsonAsync("/api/platform/tenants", new { code = $"INV-{suffix}", name = "ì´ˆëŒ€ lifecycle Tenant" });
+        Assert.Equal(HttpStatusCode.Created, tenantResponse.StatusCode);
+        var tenantId = await ReadIdAsync(tenantResponse);
+        Assert.Equal(HttpStatusCode.NoContent, (await client.PostAsync($"/api/platform/tenants/{tenantId}/activate", null)).StatusCode);
+        Assert.Equal(HttpStatusCode.Created, (await client.PostAsJsonAsync($"/api/platform/tenants/{tenantId}/memberships", new { subjectId = "invitation-admin", role = "Administrator" })).StatusCode);
+
+        client.DefaultRequestHeaders.Remove("X-Test-Subject");
+        client.DefaultRequestHeaders.Remove("X-Test-Role");
+        client.DefaultRequestHeaders.Add("X-Test-Subject", "invitation-admin");
+        client.DefaultRequestHeaders.Add("X-Tenant-Id", tenantId.ToString());
+
+        using var invitationResponse = await client.PostAsJsonAsync($"/api/platform/tenants/{tenantId}/users/invitations", new
+        {
+            email = $"invite-{suffix}@example.com",
+            displayName = "ì´ˆëŒ€ ì‚¬ìš©ì",
+            lifetimeDays = 7
+        });
+        Assert.True(invitationResponse.StatusCode == HttpStatusCode.Created,
+            await invitationResponse.Content.ReadAsStringAsync());
+        var invitationId = await ReadGuidAsync(invitationResponse, "invitationId");
+        var delivery = factory.Services.GetRequiredService<DevelopmentInvitationDelivery>();
+        Assert.True(delivery.TryGetToken(invitationId, out var token));
+
+        using var listResponse = await client.GetAsync($"/api/platform/tenants/{tenantId}/invitations?status=Pending&page=1&pageSize=10");
+        Assert.True(listResponse.StatusCode == HttpStatusCode.OK,
+            await listResponse.Content.ReadAsStringAsync());
+        Assert.Equal(1, await ReadArrayLengthAsync(listResponse));
+
+        using var resendResponse = await client.PostAsJsonAsync($"/api/platform/tenants/{tenantId}/invitations/{invitationId}/resend", new { lifetimeDays = 7 });
+        Assert.Equal(HttpStatusCode.OK, resendResponse.StatusCode);
+        Assert.True(delivery.TryGetToken(invitationId, out var resentToken));
+        Assert.NotEqual(token, resentToken);
+
+        using var acceptResponse = await client.PostAsJsonAsync("/api/platform/invitations/accept", new { token = resentToken });
+        Assert.Equal(HttpStatusCode.OK, acceptResponse.StatusCode);
+        using var userResponse = await client.GetAsync($"/api/platform/tenants/{tenantId}/users?status=Active&page=1&pageSize=10");
+        Assert.Equal(HttpStatusCode.OK, userResponse.StatusCode);
+        Assert.Equal(1, await ReadArrayLengthAsync(userResponse));
+
+        using var secondInvitation = await client.PostAsJsonAsync($"/api/platform/tenants/{tenantId}/users/invitations", new
+        {
+            email = $"revoke-{suffix}@example.com",
+            displayName = "ì² íšŒ ì‚¬ìš©ì"
+        });
+        Assert.True(secondInvitation.StatusCode == HttpStatusCode.Created,
+            await secondInvitation.Content.ReadAsStringAsync());
+        var secondInvitationId = await ReadGuidAsync(secondInvitation, "invitationId");
+        using var revokeResponse = await client.PostAsync($"/api/platform/tenants/{tenantId}/invitations/{secondInvitationId}/revoke", null);
+        Assert.Equal(HttpStatusCode.NoContent, revokeResponse.StatusCode);
+        using var revokedResponse = await client.GetAsync($"/api/platform/tenants/{tenantId}/invitations?status=Revoked");
+        Assert.Equal(HttpStatusCode.OK, revokedResponse.StatusCode);
+        Assert.Equal(1, await ReadArrayLengthAsync(revokedResponse));
+
+        using var wrongTenantResponse = await client.GetAsync($"/api/platform/tenants/{Guid.NewGuid()}/invitations");
+        Assert.NotEqual(HttpStatusCode.OK, wrongTenantResponse.StatusCode);
+    }
+
+    /// <summary>ì„±ê³µí•œ Worker ì‘ì—…ì— raw bytesë¥¼ ì €ì¥í•˜ê³  Tenant ê²½ê³„ ì•ˆì—ì„œ ë‹¤ì‹œ ìŠ¤íŠ¸ë¦¬ë°í•©ë‹ˆë‹¤.</summary>
+    [Fact]
+    public async Task WorkerRawResultHttpSmokeStoresAndStreamsBytes()
+    {
+        using var factory = new ApiHostFactory();
+        using var client = factory.CreateClient();
+        client.DefaultRequestHeaders.Add("X-Test-Subject", "platform-admin");
+        client.DefaultRequestHeaders.Add("X-Test-Role", "platform_admin");
+        var suffix = Guid.NewGuid().ToString("N")[..8];
+        using var tenantResponse = await client.PostAsJsonAsync("/api/platform/tenants", new { code = $"RES-{suffix}", name = "Worker ê²°ê³¼ Tenant" });
+        var tenantId = await ReadIdAsync(tenantResponse);
+        Assert.Equal(HttpStatusCode.NoContent, (await client.PostAsync($"/api/platform/tenants/{tenantId}/activate", null)).StatusCode);
+        Assert.Equal(HttpStatusCode.Created, (await client.PostAsJsonAsync($"/api/platform/tenants/{tenantId}/memberships", new { subjectId = "result-admin", role = "Administrator" })).StatusCode);
+
+        var taskId = Guid.NewGuid();
+        using (var scope = factory.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<WorkerDbContext>();
+            var repository = new WorkerTaskRepository(db);
+            var task = WorkerTask.Create(tenantId, "integration.raw-result", $"raw-{suffix}", "payload://raw", DateTimeOffset.UtcNow);
+            db.WorkerTasks.Add(task);
+            await db.SaveChangesAsync();
+            var leaseId = Guid.NewGuid();
+            var acquired = await repository.TryAcquireLeaseAsync(tenantId, task.Id, "integration-worker", leaseId, DateTimeOffset.UtcNow, DateTimeOffset.UtcNow.AddMinutes(5));
+            Assert.NotNull(acquired);
+            Assert.True(await repository.TryStartAsync(tenantId, task.Id, leaseId, acquired!.FencingToken, DateTimeOffset.UtcNow));
+            Assert.True(await repository.TryCompleteAsync(tenantId, task.Id, leaseId, acquired.FencingToken, DateTimeOffset.UtcNow));
+            taskId = task.Id;
+        }
+
+        client.DefaultRequestHeaders.Remove("X-Test-Subject");
+        client.DefaultRequestHeaders.Remove("X-Test-Role");
+        client.DefaultRequestHeaders.Add("X-Test-Subject", "result-admin");
+        client.DefaultRequestHeaders.Add("X-Tenant-Id", tenantId.ToString());
+        using var body = new ByteArrayContent(Encoding.UTF8.GetBytes("EDAN raw result"));
+        body.Headers.ContentType = new global::System.Net.Http.Headers.MediaTypeHeaderValue("text/plain");
+        using var storeResponse = await client.PutAsync($"/api/platform/tenants/{tenantId}/worker/tasks/{taskId}/result/raw", body);
+        Assert.Equal(HttpStatusCode.OK, storeResponse.StatusCode);
+
+        using var metadataResponse = await client.GetAsync($"/api/platform/tenants/{tenantId}/worker/tasks/{taskId}/result");
+        Assert.Equal(HttpStatusCode.OK, metadataResponse.StatusCode);
+        using var rawResponse = await client.GetAsync($"/api/platform/tenants/{tenantId}/worker/tasks/{taskId}/result/raw");
+        Assert.Equal(HttpStatusCode.OK, rawResponse.StatusCode);
+        Assert.Equal("EDAN raw result", Encoding.UTF8.GetString(await rawResponse.Content.ReadAsByteArrayAsync()));
+        Assert.Equal("text/plain", rawResponse.Content.Headers.ContentType?.MediaType);
+
+        using var wrongTenantResponse = await client.GetAsync($"/api/platform/tenants/{Guid.NewGuid()}/worker/tasks/{taskId}/result/raw");
+        Assert.NotEqual(HttpStatusCode.OK, wrongTenantResponse.StatusCode);
+    }
+
+    [Fact]
+    public void FactoriesUseSeparateDatabasesBeforeServiceRegistration()
+    {
+        using var first = new ApiHostFactory();
+        using var second = new ApiHostFactory();
+        using var firstClient = first.CreateClient();
+        using var secondClient = second.CreateClient();
+        using var firstScope = first.Services.CreateScope();
+        using var secondScope = second.Services.CreateScope();
+
+        var firstPaths = DatabasePaths(firstScope.ServiceProvider);
+        var secondPaths = DatabasePaths(secondScope.ServiceProvider);
+        Assert.Equal(3, firstPaths.Distinct(StringComparer.OrdinalIgnoreCase).Count());
+        Assert.Empty(firstPaths.Intersect(secondPaths, StringComparer.OrdinalIgnoreCase));
+        Assert.All(firstPaths.Concat(secondPaths), path =>
+            Assert.Equal(Path.GetFullPath(Path.GetTempPath()).TrimEnd(Path.DirectorySeparatorChar),
+                Path.GetDirectoryName(Path.GetFullPath(path))));
+
+        static string[] DatabasePaths(IServiceProvider services) =>
+        [
+            services.GetRequiredService<PlatformDbContext>().Database.GetDbConnection().DataSource,
+            services.GetRequiredService<WorkerDbContext>().Database.GetDbConnection().DataSource,
+            services.GetRequiredService<DataSetDbContext>().Database.GetDbConnection().DataSource
+        ];
+    }
+
+    [Fact]
+    public async Task OpenApiDocumentContainsPlatformProvisioningRoutes()
+    {
+        using var factory = new ApiHostFactory();
+        using var client = factory.CreateClient();
+        using var response = await client.GetAsync("/openapi/v1.json");
+
+        Assert.Equal(HttpStatusCode.OK, response.StatusCode);
+        var document = await response.Content.ReadAsStringAsync();
+        Assert.Contains("/api/platform/tenants", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/resources", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/policies", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/authorization-policies", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/authorization-policies/{policyId}", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/authorization-policies/{policyId}/enabled", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/storage-quota-policies", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/storage-quota-policies/{policyId}", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/storage-quota-policies/{policyId}/history", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/storage-quota-policies/{policyId}/enabled", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/authorization-audit", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/authorization-audit/integrity", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/authorization-audit/integrity/verify", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/authorization-audit/archives", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/authorization-audit/archives/{archiveId}", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/authorization-audit/archives/{archiveId}/verify", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/authorization-audit/retention", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/authorization-audit/archive-jobs", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/authorization-audit/archive-schedule", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/authorization-audit/archive-jobs/{jobId}", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/authorization-audit/archive-jobs/{jobId}/retry", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/authorization-audit/archive-jobs/{jobId}/verify", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/datasets", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/datasets/{dataSetId}/schemas", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/datasets/{dataSetId}/schemas/diff", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/datasets/{dataSetId}/schemas/{version}/rollback", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/datasets/{dataSetId}/archive", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/datasets/{dataSetId}/restore", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/datasets/{dataSetId}/storage/reset", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/datasets/{dataSetId}/content", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/datasets/{dataSetId}/usage", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/datasets/{dataSetId}/activate", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/datasets/validation-profiles", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/datasets/validation-profiles/{profileId}/revisions", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/datasets/validation-profiles/{profileId}", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/datasets/validations/{executionId}", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/datasets/validations/{executionId}/details", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/storage-usage", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/storage-usage/history", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/storage-usage/quota-events", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/worker/tasks", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/worker/tasks/{taskId}", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/users/{userId}/status", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/worker/tasks/{taskId}/result", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/worker/tasks/{taskId}/cancel", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/worker/tasks/{taskId}/retry", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/worker/dead-letters", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/worker/dead-letters/{taskId}/replay", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/worker/deliveries", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/worker/deliveries/{deliveryId}", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/organizations/{organizationId}/memberships", document, StringComparison.Ordinal);
+        Assert.Contains("/api/platform/tenants/{tenantId}/organizations/{organizationId}/projects/{projectId}/memberships", document, StringComparison.Ordinal);
+        Assert.Contains("/health", document, StringComparison.Ordinal);
+        Assert.Contains("/health/database", document, StringComparison.Ordinal);
+        Assert.Contains("\"Bearer\"", document, StringComparison.Ordinal);
+        Assert.Contains("X-Tenant-Id", document, StringComparison.Ordinal);
+        Assert.Contains("X-Request-Id", document, StringComparison.Ordinal);
+        Assert.Contains("Idempotency-Key", document, StringComparison.Ordinal);
+        Assert.Contains("Replay-Request-Id", document, StringComparison.Ordinal);
+
+        using var openApiJson = JsonDocument.Parse(document);
+        AssertBearerSecurityAndTenantHeader(openApiJson.RootElement,
+            "/api/platform/tenants/{tenantId}/datasets/{dataSetId}", "get", requiredTenantHeader: true);
+        AssertBearerSecurityAndTenantHeader(openApiJson.RootElement,
+            "/api/platform/resources", "post", requiredTenantHeader: true);
+        AssertBearerSecurityAndTenantHeader(openApiJson.RootElement,
+            "/api/platform/tenants/mine", "get", requiredTenantHeader: false);
+        AssertBearerSecurityAndTenantHeader(openApiJson.RootElement,
+            "/api/platform/tenants", "post", requiredTenantHeader: false);
+        AssertBearerSecurityAndTenantHeader(openApiJson.RootElement,
+            "/api/platform/tenants/{tenantId}/activate", "post", requiredTenantHeader: false);
+        AssertBearerSecurityAndTenantHeader(openApiJson.RootElement,
+            "/api/platform/tenants/{tenantId}/memberships", "post", requiredTenantHeader: false);
+        AssertRequiredHeader(openApiJson.RootElement, "/api/platform/tenants/{tenantId}/datasets/{dataSetId}/validations", "post", "Idempotency-Key");
+        AssertRequiredHeader(openApiJson.RootElement, "/api/platform/tenants/{tenantId}/worker/tasks", "post", "Idempotency-Key");
+        AssertRequiredHeader(openApiJson.RootElement, "/api/platform/tenants/{tenantId}/worker/deliveries", "post", "Idempotency-Key");
+        AssertRequiredHeader(openApiJson.RootElement, "/api/platform/tenants/{tenantId}/worker/dead-letters/{taskId}/replay", "post", "Replay-Request-Id");
+        AssertBearerSecurityAndTenantHeader(openApiJson.RootElement,
+            "/api/platform/tenants/{tenantId}/datasets/validations/{executionId}/details", "get", requiredTenantHeader: true);
+        AssertBearerSecurityAndTenantHeader(openApiJson.RootElement,
+            "/api/platform/tenants/{tenantId}/worker/deliveries/{deliveryId}", "get", requiredTenantHeader: true);
+        var healthResponseHeaders = openApiJson.RootElement
+            .GetProperty("paths")
+            .GetProperty("/health")
+            .GetProperty("get")
+            .GetProperty("responses")
+            .GetProperty("200")
+            .GetProperty("headers");
+        Assert.True(healthResponseHeaders.TryGetProperty("X-Request-Id", out _));
+
+        static void AssertRequiredHeader(JsonElement document, string path, string method, string name)
+        {
+            var operation = document.GetProperty("paths").GetProperty(path).GetProperty(method);
+            var header = Assert.Single(operation.GetProperty("parameters").EnumerateArray(), parameter =>
+                string.Equals(parameter.GetProperty("name").GetString(), name, StringComparison.Ordinal)
+                && parameter.GetProperty("in").GetString() == "header"
+                && parameter.GetProperty("required").GetBoolean());
+            if (name == "Idempotency-Key")
+            {
+                var schema = header.GetProperty("schema");
+                Assert.Equal(1, schema.GetProperty("minLength").GetInt32());
+                Assert.Equal(200, schema.GetProperty("maxLength").GetInt32());
+            }
+            else if (name == "Replay-Request-Id")
+            {
+                Assert.Equal("uuid", header.GetProperty("schema").GetProperty("format").GetString());
+            }
+        }
+
+        static void AssertBearerSecurityAndTenantHeader(
+            JsonElement document, string path, string method, bool requiredTenantHeader)
+        {
+            var operation = document.GetProperty("paths").GetProperty(path).GetProperty(method);
+            Assert.Contains(operation.GetProperty("security").EnumerateArray(), requirement =>
+                requirement.TryGetProperty("Bearer", out _));
+            var tenantHeader = Assert.Single(operation.GetProperty("parameters").EnumerateArray(), parameter =>
+                string.Equals(parameter.GetProperty("name").GetString(), "X-Tenant-Id", StringComparison.Ordinal)
+                && parameter.GetProperty("in").GetString() == "header");
+            var actualRequired = tenantHeader.TryGetProperty("required", out var required)
+                && required.GetBoolean();
+            Assert.Equal(requiredTenantHeader, actualRequired);
+        }
+    }
+
+    /// <summary>API Hostê°€ ì‚¬ìš©í•˜ëŠ” ë„¤ ê°œì˜ SQLite ë°ì´í„°ë² ì´ìŠ¤ë¥¼ ë°±ì—…í•˜ê³  ìƒˆ ê²½ë¡œì—ì„œ ë³µì›í•  ìˆ˜ ìˆëŠ”ì§€ ê²€ì¦í•©ë‹ˆë‹¤.</summary>
+    /// <remarks>
+    /// ê°œë°œ í™˜ê²½ì˜ PlatformÂ·WorkerÂ·DataSet ë©”íƒ€ë°ì´í„°Â·DataSet ì½˜í…ì¸  ë°ì´í„°ë² ì´ìŠ¤ë¥¼ ê°ê° ë°±ì—…í•©ë‹ˆë‹¤.
+    /// ë°±ì—… ì „ WALì„ ì •ë¦¬í•˜ê³  ë¬´ê²°ì„±ì„ í™•ì¸í•œ ë‹¤ìŒ, ë°±ì—… íŒŒì¼ì„ ë³„ë„ ë³µì› ê²½ë¡œì— ë³µì‚¬í•˜ì—¬ ë‹¤ì‹œ ë¬´ê²°ì„±ê³¼ í…Œì´ë¸” ì¡´ì¬ë¥¼ í™•ì¸í•©ë‹ˆë‹¤.
+    /// ì´ ê²€ì¦ì€ ìš´ì˜ ë°ì´í„°ë² ì´ìŠ¤ ê³µê¸‰ìë‚˜ ì™¸ë¶€ ë°±ì—… ì €ì¥ì†Œì˜ ê³„ì•½ì„ ëŒ€ì‹ í•˜ì§€ ì•ŠìŠµë‹ˆë‹¤.
+    /// </remarks>
+    [Fact]
+    public async Task LocalSqliteBackupAndRestoreCoversAllHostDatabases()
+    {
+        var backupRoot = Path.Combine(Path.GetTempPath(), $"edan-tensor-backup-restore-{Guid.NewGuid():N}");
+        Directory.CreateDirectory(backupRoot);
+
+        try
+        {
+            using (var factory = new ApiHostFactory())
+            using (var client = factory.CreateClient())
+            {
+                using var health = await client.GetAsync("/health/database");
+                Assert.Equal(HttpStatusCode.OK, health.StatusCode);
+
+                await using (var scope = factory.Services.CreateAsyncScope())
+                {
+                    var storageAdapter = scope.ServiceProvider.GetRequiredService<IDataSetStorageAdapter>();
+                    var allocation = new DataSetStorageAllocation(
+                        new EDAN.Tensor.DataSet.Domain.Model.DataSetId(Guid.NewGuid()),
+                        new EDAN.Tensor.DataSet.Domain.Model.DataSetScope(Guid.NewGuid(), Guid.NewGuid(), Guid.NewGuid()));
+                    var reference = await storageAdapter.AllocateAsync(allocation);
+                    await using var content = new MemoryStream("backup-restore-marker"u8.ToArray());
+                    await storageAdapter.WriteAsync(
+                        allocation,
+                        reference,
+                        content,
+                        new DataSetStorageQuotaPolicy(null, null, null, null));
+                }
+
+                var databases = new[]
+                {
+                    (Name: "platform", Path: factory.ConfiguredDatabases[0]),
+                    (Name: "worker", Path: factory.ConfiguredDatabases[1]),
+                    (Name: "dataset", Path: factory.ConfiguredDatabases[2]),
+                    (Name: "dataset-content", Path: factory.ConfiguredDatabases[3])
+                };
+
+                foreach (var database in databases)
+                {
+                    var backupPath = Path.Combine(backupRoot, database.Name + ".backup.db");
+                    var restoredPath = Path.Combine(backupRoot, database.Name + ".restored.db");
+                    await BackupSqliteAsync(database.Path, backupPath);
+                    File.Copy(backupPath, restoredPath, overwrite: true);
+
+                    Assert.True(File.Exists(backupPath));
+                    Assert.True(File.Exists(restoredPath));
+                    Assert.True(await IsHealthySqliteDatabaseAsync(restoredPath));
+                }
+
+                await using var restoredContent = new SqliteConnection(
+                    $"Data Source={Path.Combine(backupRoot, "dataset-content.restored.db")};Pooling=False");
+                await restoredContent.OpenAsync();
+                await using var contentCommand = restoredContent.CreateCommand();
+                contentCommand.CommandText = "SELECT COUNT(*) FROM DataSetContent WHERE Content = $content;";
+                contentCommand.Parameters.AddWithValue("$content", "backup-restore-marker"u8.ToArray());
+                Assert.Equal(1L, (long)(await contentCommand.ExecuteScalarAsync() ?? 0L));
+            }
+
+            Assert.Equal(8, Directory.GetFiles(backupRoot, "*.db").Length);
+        }
+        finally
+        {
+            if (Directory.Exists(backupRoot))
+                Directory.Delete(backupRoot, recursive: true);
+        }
+    }
+
+    /// <summary>SQLite ì›ë³¸ì˜ WAL ë³€ê²½ì„ ì •ë¦¬í•˜ê³  ë¬´ê²°ì„±ì´ í™•ì¸ëœ ë°±ì—… íŒŒì¼ì„ ìƒì„±í•©ë‹ˆë‹¤.</summary>
+    private static async Task BackupSqliteAsync(string sourcePath, string backupPath)
+    {
+        await using var connection = new SqliteConnection($"Data Source={sourcePath};Pooling=False");
+        await connection.OpenAsync();
+
+        await using (var checkpoint = connection.CreateCommand())
+        {
+            checkpoint.CommandText = "PRAGMA wal_checkpoint(TRUNCATE);";
+            await checkpoint.ExecuteNonQueryAsync();
+        }
+
+        Assert.True(await IsHealthySqliteDatabaseAsync(connection));
+
+        await using var backup = connection.CreateCommand();
+        backup.CommandText = "VACUUM INTO $backupPath;";
+        backup.Parameters.AddWithValue("$backupPath", backupPath);
+        await backup.ExecuteNonQueryAsync();
+    }
+
+    /// <summary>ì—´ë¦° SQLite ì—°ê²°ì´ ë¬´ê²°ì„± ê²€ì‚¬ì— í†µê³¼í•˜ê³  í•˜ë‚˜ ì´ìƒì˜ í…Œì´ë¸”ì„ í¬í•¨í•˜ëŠ”ì§€ í™•ì¸í•©ë‹ˆë‹¤.</summary>
+    private static async Task<bool> IsHealthySqliteDatabaseAsync(string path)
+    {
+        await using var connection = new SqliteConnection($"Data Source={path};Pooling=False");
+        await connection.OpenAsync();
+        return await IsHealthySqliteDatabaseAsync(connection);
+    }
+
+    /// <summary>ì—´ë¦° SQLite ì—°ê²°ì˜ ë¬´ê²°ì„± ê²°ê³¼ì™€ í…Œì´ë¸” ìˆ˜ë¥¼ í™•ì¸í•©ë‹ˆë‹¤.</summary>
+    private static async Task<bool> IsHealthySqliteDatabaseAsync(SqliteConnection connection)
+    {
+        await using var integrity = connection.CreateCommand();
+        integrity.CommandText = "PRAGMA integrity_check;";
+        var integrityResult = Convert.ToString(await integrity.ExecuteScalarAsync());
+
+        await using var tables = connection.CreateCommand();
+        tables.CommandText = "SELECT COUNT(*) FROM sqlite_master WHERE type = 'table';";
+        var tableCount = Convert.ToInt64(await tables.ExecuteScalarAsync());
+        return string.Equals(integrityResult, "ok", StringComparison.OrdinalIgnoreCase) && tableCount > 0;
+    }
+
+    /// <summary>Development í™˜ê²½ì˜ Swagger UIê°€ API OpenAPI ë¬¸ì„œë¥¼ í‘œì‹œí•©ë‹ˆë‹¤.</summary>
+    [Fact]
+    public async Task DevelopmentSwaggerUiDisplaysOpenApiDocument()
+    {
+        using var factory = new ApiHostFactory();
+        using var client = factory.CreateClient();
+
+        using var response = await client.GetAsync("/swagger/index.html");
+        var document = await response.Content.ReadAsStringAsync();
+
+        Assert.Equal(HttpStatusCode.OK, response.StatusCode);
+        Assert.Contains("swagger-ui", document, StringComparison.OrdinalIgnoreCase);
+
+        using var scriptResponse = await client.GetAsync("/swagger/index.js");
+        var script = await scriptResponse.Content.ReadAsStringAsync();
+
+        Assert.Equal(HttpStatusCode.OK, scriptResponse.StatusCode);
+        Assert.Contains("/openapi/v1.json", script, StringComparison.Ordinal);
+    }
+
+    /// <summary>ì‹¤ì œ API Hostê°€ ì˜ëª»ëœ JSONì„ ê³µí†µ ì˜¤ë¥˜ ê³„ì•½ìœ¼ë¡œ ë°˜í™˜í•©ë‹ˆë‹¤.</summary>
+    [Fact]
+    public async Task MalformedJsonReturnsCommonApiErrorContract()
+    {
+        using var factory = new ApiHostFactory();
+        using var client = factory.CreateClient();
+        client.DefaultRequestHeaders.Add("X-Test-Subject", "platform-admin");
+        client.DefaultRequestHeaders.Add("X-Test-Role", "platform_admin");
+
+        using var content = new StringContent("{", Encoding.UTF8, "application/json");
+        using var response = await client.PostAsync("/api/platform/tenants", content);
+
+        Assert.Equal(HttpStatusCode.BadRequest, response.StatusCode);
+        Assert.Equal("api.invalid_json", await ReadErrorCodeAsync(response));
+    }
+
+    /// <summary>APIì™€ ë°ì´í„°ë² ì´ìŠ¤ ìƒíƒœ í™•ì¸ APIê°€ ëª¨ë“  ë¡œì»¬ ì €ì¥ì†Œì˜ ìƒíƒœë¥¼ ë°˜í™˜í•©ë‹ˆë‹¤.</summary>
+    [Fact]
+    public async Task HealthEndpointsReportAllConfiguredDatabases()
+    {
+        using var factory = new ApiHostFactory();
+        using var client = factory.CreateClient();
+
+        using var healthResponse = await client.GetAsync("/health");
+        Assert.Equal(HttpStatusCode.OK, healthResponse.StatusCode);
+        using var healthDocument = await JsonDocument.ParseAsync(
+            await healthResponse.Content.ReadAsStreamAsync());
+        Assert.Equal("Healthy", healthDocument.RootElement.GetProperty("status").GetString());
+        Assert.True(healthDocument.RootElement.GetProperty("canConnect").GetBoolean());
+        AssertAllDatabasesConnected(healthDocument.RootElement.GetProperty("databases"));
+
+        using var databaseResponse = await client.GetAsync("/health/database");
+        Assert.Equal(HttpStatusCode.OK, databaseResponse.StatusCode);
+        using var databaseDocument = await JsonDocument.ParseAsync(
+            await databaseResponse.Content.ReadAsStreamAsync());
+        Assert.Equal("Connected", databaseDocument.RootElement.GetProperty("status").GetString());
+        Assert.Equal("Green", databaseDocument.RootElement.GetProperty("indicator").GetString());
+        Assert.True(databaseDocument.RootElement.GetProperty("canConnect").GetBoolean());
+        AssertAllDatabasesConnected(databaseDocument.RootElement.GetProperty("databases"));
+
+        static void AssertAllDatabasesConnected(JsonElement databases)
+        {
+            Assert.True(databases.GetProperty("Platform").GetBoolean());
+            Assert.True(databases.GetProperty("Worker").GetBoolean());
+            Assert.True(databases.GetProperty("DataSet").GetBoolean());
+            Assert.True(databases.GetProperty("DataSetContent").GetBoolean());
+        }
+    }
+
+    /// <summary>ì„±ê³µ ì‘ë‹µê³¼ ê³µí†µ ì˜¤ë¥˜ ì‘ë‹µì´ ì„œë²„ ìš”ì²­ ì‹ë³„ìë¥¼ ë°˜í™˜í•©ë‹ˆë‹¤.</summary>
+    [Fact]
+    public async Task ResponsesExposeServerGeneratedRequestIdForSuccessAndError()
+    {
+        using var factory = new ApiHostFactory();
+        using var client = factory.CreateClient();
+
+        using var healthResponse = await client.GetAsync("/health");
+        Assert.Equal(HttpStatusCode.OK, healthResponse.StatusCode);
+        var healthRequestId = ReadRequestId(healthResponse);
+
+        client.DefaultRequestHeaders.Add("X-Test-Subject", "platform-admin");
+        client.DefaultRequestHeaders.Add("X-Test-Role", "platform_admin");
+        using var malformedContent = new StringContent("{", Encoding.UTF8, "application/json");
+        using var errorResponse = await client.PostAsync("/api/platform/tenants", malformedContent);
+        Assert.Equal(HttpStatusCode.BadRequest, errorResponse.StatusCode);
+        var errorRequestId = ReadRequestId(errorResponse);
+
+        Assert.NotEqual(healthRequestId, errorRequestId);
+
+        static string ReadRequestId(HttpResponseMessage response)
+        {
+            Assert.True(response.Headers.TryGetValues("X-Request-Id", out var values));
+            var requestId = Assert.Single(values);
+            Assert.False(string.IsNullOrWhiteSpace(requestId));
+            return requestId;
+        }
+    }
+
+    [Fact]
+    public async Task TenantProvisioningUsesPersistedMembershipForTenantAuthorization()
+    {
+        using var factory = new ApiHostFactory();
+        using var client = factory.CreateClient();
+
+        using var anonymousResponse = await client.PostAsJsonAsync("/api/platform/tenants", new
+        {
+            code = "ANON",
+            name = "ìµëª… ìš”ì²­"
+        });
+        Assert.Equal(HttpStatusCode.Unauthorized, anonymousResponse.StatusCode);
+
+        client.DefaultRequestHeaders.Add("X-Test-Subject", "platform-admin");
+        client.DefaultRequestHeaders.Add("X-Test-Role", "platform_admin");
+        var suffix = Guid.NewGuid().ToString("N")[..8];
+
+        using var tenantResponse = await client.PostAsJsonAsync("/api/platform/tenants", new
+        {
+            code = $"IT-{suffix}",
+            name = "í†µí•© í…ŒìŠ¤íŠ¸ í…Œë„ŒíŠ¸"
+        });
+        Assert.Equal(HttpStatusCode.Created, tenantResponse.StatusCode);
+        var tenantId = await ReadIdAsync(tenantResponse);
+
+        using var activationResponse = await client.PostAsync($"/api/platform/tenants/{tenantId}/activate", content: null);
+        Assert.Equal(HttpStatusCode.NoContent, activationResponse.StatusCode);
+
+        using var membershipResponse = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/memberships", new
+            {
+                subjectId = "tenant-user",
+                role = "Administrator"
+            });
+        Assert.Equal(HttpStatusCode.Created, membershipResponse.StatusCode);
+
+        using var secondTenantResponse = await client.PostAsJsonAsync("/api/platform/tenants", new
+        {
+            code = $"IT2-{suffix}",
+            name = "ë‘ ë²ˆì§¸ í†µí•© í…ŒìŠ¤íŠ¸ í…Œë„ŒíŠ¸"
+        });
+        Assert.Equal(HttpStatusCode.Created, secondTenantResponse.StatusCode);
+        var secondTenantId = await ReadIdAsync(secondTenantResponse);
+        using var secondActivationResponse = await client.PostAsync(
+            $"/api/platform/tenants/{secondTenantId}/activate", content: null);
+        Assert.Equal(HttpStatusCode.NoContent, secondActivationResponse.StatusCode);
+        using var secondMembershipResponse = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{secondTenantId}/memberships", new
+            {
+                subjectId = "tenant-user",
+                role = "Member"
+            });
+        Assert.Equal(HttpStatusCode.Created, secondMembershipResponse.StatusCode);
+
+        client.DefaultRequestHeaders.Remove("X-Test-Subject");
+        client.DefaultRequestHeaders.Remove("X-Test-Role");
+        client.DefaultRequestHeaders.Add("X-Test-Subject", "tenant-user");
+
+        using var membershipsResponse = await client.GetAsync("/api/platform/tenants/mine");
+        Assert.Equal(HttpStatusCode.OK, membershipsResponse.StatusCode);
+        Assert.Equal(2, await ReadArrayLengthAsync(membershipsResponse));
+
+        client.DefaultRequestHeaders.Add("X-Tenant-Id", tenantId.ToString());
+        using var mismatchResponse = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{Guid.NewGuid()}/organizations", new
+            {
+                code = "NOPE",
+                name = "ë‹¤ë¥¸ í…Œë„ŒíŠ¸ ì ‘ê·¼"
+            });
+        Assert.Equal(HttpStatusCode.Forbidden, mismatchResponse.StatusCode);
+
+        using var organizationResponse = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/organizations", new
+            {
+                code = "ORG",
+                name = "í†µí•© í…ŒìŠ¤íŠ¸ ì¡°ì§"
+            });
+        Assert.True(organizationResponse.StatusCode == HttpStatusCode.Created,
+            await organizationResponse.Content.ReadAsStringAsync());
+        var organizationId = await ReadIdAsync(organizationResponse);
+
+        using var projectResponse = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/organizations/{organizationId}/projects", new
+            {
+                code = "CORE",
+                name = "í†µí•© í…ŒìŠ¤íŠ¸ í”„ë¡œì íŠ¸"
+            });
+        Assert.Equal(HttpStatusCode.Created, projectResponse.StatusCode);
+        var projectId = await ReadIdAsync(projectResponse);
+
+        using var resourceResponse = await client.PostAsJsonAsync("/api/platform/resources", new
+        {
+            organizationId,
+            projectId,
+            resourceType = "DataSet",
+            name = "í†µí•© í…ŒìŠ¤íŠ¸ ë°ì´í„°"
+        });
+        Assert.Equal(HttpStatusCode.Created, resourceResponse.StatusCode);
+
+        using var policyResponse = await client.PostAsJsonAsync("/api/platform/policies", new
+        {
+            organizationId,
+            projectId,
+            key = "retention.days",
+            value = "30"
+        });
+        Assert.Equal(HttpStatusCode.Created, policyResponse.StatusCode);
+
+        // ìƒˆ êµ¬ì„±ì›ì€ Tenant ì†Œì†ë§Œìœ¼ë¡œ ì¡°ì§Â·í”„ë¡œì íŠ¸ ìì› ìƒì„± ê¶Œí•œì„ ì–»ì§€ ì•ŠìŠµë‹ˆë‹¤.
+        client.DefaultRequestHeaders.Remove("X-Test-Subject");
+        client.DefaultRequestHeaders.Add("X-Test-Subject", "platform-admin");
+        client.DefaultRequestHeaders.Add("X-Test-Role", "platform_admin");
+        using var scopedTenantMembership = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/memberships", new
+            {
+                subjectId = "scoped-user",
+                role = "Member"
+            });
+        Assert.Equal(HttpStatusCode.Created, scopedTenantMembership.StatusCode);
+
+        client.DefaultRequestHeaders.Remove("X-Test-Role");
+        client.DefaultRequestHeaders.Remove("X-Test-Subject");
+        client.DefaultRequestHeaders.Add("X-Test-Subject", "scoped-user");
+        using var memberOrganization = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/organizations", new
+            {
+                code = $"MEMBER-ORG-{suffix}",
+                name = "êµ¬ì„±ì› ì¡°ì§ ìƒì„± ì‹œë„"
+            });
+        Assert.Equal(HttpStatusCode.Forbidden, memberOrganization.StatusCode);
+
+        using var memberProject = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/organizations/{organizationId}/projects", new
+            {
+                code = $"MEMBER-PRJ-{suffix}",
+                name = "êµ¬ì„±ì› í”„ë¡œì íŠ¸ ìƒì„± ì‹œë„"
+            });
+        Assert.Equal(HttpStatusCode.Forbidden, memberProject.StatusCode);
+
+        using var memberInvitation = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/users/invitations", new
+            {
+                email = $"member-{suffix}@example.com",
+                displayName = "êµ¬ì„±ì› ì´ˆëŒ€ ì‹œë„"
+            });
+        Assert.Equal(HttpStatusCode.Forbidden, memberInvitation.StatusCode);
+
+        client.DefaultRequestHeaders.Remove("X-Test-Role");
+        client.DefaultRequestHeaders.Remove("X-Test-Subject");
+        client.DefaultRequestHeaders.Add("X-Test-Subject", "tenant-user");
+        using var organizationGrant = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/organizations/{organizationId}/memberships", new
+            {
+                subjectId = "scoped-user",
+                role = "Contributor"
+            });
+        Assert.Equal(HttpStatusCode.Created, organizationGrant.StatusCode);
+        using var projectGrant = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/organizations/{organizationId}/projects/{projectId}/memberships", new
+            {
+                subjectId = "scoped-user",
+                role = "Reader"
+            });
+        Assert.Equal(HttpStatusCode.Created, projectGrant.StatusCode);
+
+        using var denyPolicyResponse = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/authorization-policies", new
+            {
+                organizationId = (Guid?)null,
+                projectId = (Guid?)null,
+                subjectId = "scoped-user",
+                action = "resource:create",
+                resourceType = "Document",
+                effect = "Deny",
+                priority = 100
+            });
+        Assert.Equal(HttpStatusCode.Created, denyPolicyResponse.StatusCode);
+        var denyPolicyId = await ReadIdAsync(denyPolicyResponse);
+
+        using var policyListResponse = await client.GetAsync($"/api/platform/tenants/{tenantId}/authorization-policies");
+        Assert.Equal(HttpStatusCode.OK, policyListResponse.StatusCode);
+        Assert.True(await ReadArrayLengthAsync(policyListResponse) >= 1);
+
+        using var policyUpdateResponse = await client.PutAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/authorization-policies/{denyPolicyId}",
+            new { effect = "Deny", priority = 101 });
+        Assert.Equal(HttpStatusCode.NoContent, policyUpdateResponse.StatusCode);
+
+        using var policyDisableResponse = await client.PatchAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/authorization-policies/{denyPolicyId}/enabled",
+            new { isEnabled = false });
+        Assert.Equal(HttpStatusCode.NoContent, policyDisableResponse.StatusCode);
+
+        using var policyEnableResponse = await client.PatchAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/authorization-policies/{denyPolicyId}/enabled",
+            new { isEnabled = true });
+        Assert.Equal(HttpStatusCode.NoContent, policyEnableResponse.StatusCode);
+
+        client.DefaultRequestHeaders.Remove("X-Test-Subject");
+        client.DefaultRequestHeaders.Add("X-Test-Subject", "scoped-user");
+        using var organizationScopedResource = await client.PostAsJsonAsync("/api/platform/resources", new
+        {
+            organizationId,
+            projectId = (Guid?)null,
+            resourceType = "Document",
+            name = "ì¡°ì§ ë²”ìœ„ ë¬¸ì„œ"
+        });
+        Assert.Equal(HttpStatusCode.Forbidden, organizationScopedResource.StatusCode);
+
+        using var allowedOrganizationResource = await client.PostAsJsonAsync("/api/platform/resources", new
+        {
+            organizationId,
+            projectId = (Guid?)null,
+            resourceType = "Image",
+            name = "í—ˆìš©ëœ ì¡°ì§ ë²”ìœ„ ì´ë¯¸ì§€"
+        });
+        Assert.Equal(HttpStatusCode.Created, allowedOrganizationResource.StatusCode);
+
+        using var projectScopedResource = await client.PostAsJsonAsync("/api/platform/resources", new
+        {
+            organizationId,
+            projectId,
+            resourceType = "Spreadsheet",
+            name = "í”„ë¡œì íŠ¸ ë²”ìœ„ ë¬¸ì„œ"
+        });
+        Assert.Equal(HttpStatusCode.Forbidden, projectScopedResource.StatusCode);
+
+        client.DefaultRequestHeaders.Remove("X-Test-Subject");
+        client.DefaultRequestHeaders.Add("X-Test-Subject", "tenant-user");
+
+        using var invitationResponse = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/users/invitations", new
+            {
+                email = $"user-{suffix}@example.com",
+                displayName = "í†µí•© í…ŒìŠ¤íŠ¸ ì‚¬ìš©ì"
+            });
+        Assert.Equal(HttpStatusCode.Created, invitationResponse.StatusCode);
+
+        // Tenant ê´€ë¦¬ìëŠ” ìì‹ ì˜ Tenant ê°ì‚¬ ê¸°ë¡ì„ í•„í„°ì™€ í˜ì´ì§€ ì¡°ê±´ìœ¼ë¡œ ì¡°íšŒí•  ìˆ˜ ìˆìŠµë‹ˆë‹¤.
+        using var auditResponse = await client.GetAsync(
+            $"/api/platform/tenants/{tenantId}/authorization-audit?page=1&pageSize=10&subjectId=tenant-user");
+        Assert.Equal(HttpStatusCode.OK, auditResponse.StatusCode);
+        using var auditDocument = await JsonDocument.ParseAsync(await auditResponse.Content.ReadAsStreamAsync());
+        Assert.True(auditDocument.RootElement.GetProperty("totalCount").GetInt32() > 0);
+        Assert.True(auditDocument.RootElement.GetProperty("items").GetArrayLength() > 0);
+
+        using var invalidAuditPageResponse = await client.GetAsync(
+            $"/api/platform/tenants/{tenantId}/authorization-audit?page=1&pageSize=101");
+        Assert.Equal(HttpStatusCode.BadRequest, invalidAuditPageResponse.StatusCode);
+
+        // ê¸°ê°„ë³„ ì²´í¬ì„¬ì„ ìƒì„±í•˜ê³  ì™¸ë¶€ì— ë³´ê´€í•œ ê¸°ì¤€ê°’ê³¼ ë‹¤ì‹œ ë¹„êµí•©ë‹ˆë‹¤.
+        var fromUtc = DateTimeOffset.UtcNow.AddDays(-1);
+        var toUtc = DateTimeOffset.UtcNow.AddDays(1);
+        using var integrityResponse = await client.GetAsync(
+            $"/api/platform/tenants/{tenantId}/authorization-audit/integrity?fromUtc={Uri.EscapeDataString(fromUtc.ToString("O"))}&toUtc={Uri.EscapeDataString(toUtc.ToString("O"))}");
+        Assert.Equal(HttpStatusCode.OK, integrityResponse.StatusCode);
+        using var integrityDocument = await JsonDocument.ParseAsync(await integrityResponse.Content.ReadAsStreamAsync());
+        var digest = integrityDocument.RootElement.GetProperty("sha256").GetString();
+        Assert.False(string.IsNullOrWhiteSpace(digest));
+
+        using var verifyResponse = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/authorization-audit/integrity/verify", new
+            {
+                fromUtc,
+                toUtc,
+                expectedSha256 = digest
+            });
+        Assert.Equal(HttpStatusCode.OK, verifyResponse.StatusCode);
+        using var verifyDocument = await JsonDocument.ParseAsync(await verifyResponse.Content.ReadAsStreamAsync());
+        Assert.True(verifyDocument.RootElement.GetProperty("isValid").GetBoolean());
+        // ì•„ì¹´ì´ë¸Œ ì‘ì—… ìƒì„± í›„ ìƒíƒœì™€ ì‹¤í–‰ ì´ë ¥ì„ ì¡°íšŒí•˜ê³  ì²´í¬ì„¬ì„ ê²€ì¦í•©ë‹ˆë‹¤.
+        using var archiveJobResponse = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/authorization-audit/archive-jobs", new
+            {
+                fromUtc,
+                toUtc
+            });
+        Assert.Equal(HttpStatusCode.Created, archiveJobResponse.StatusCode);
+        using var archiveJobDocument = await JsonDocument.ParseAsync(await archiveJobResponse.Content.ReadAsStreamAsync());
+        var archiveJobId = archiveJobDocument.RootElement.GetProperty("jobId").GetGuid();
+        Assert.Equal("Completed", archiveJobDocument.RootElement.GetProperty("status").GetString());
+
+        using var archiveJobDetailsResponse = await client.GetAsync(
+            $"/api/platform/tenants/{tenantId}/authorization-audit/archive-jobs/{archiveJobId}");
+        Assert.Equal(HttpStatusCode.OK, archiveJobDetailsResponse.StatusCode);
+        using var archiveJobDetails = await JsonDocument.ParseAsync(await archiveJobDetailsResponse.Content.ReadAsStreamAsync());
+        Assert.Single(archiveJobDetails.RootElement.GetProperty("attempts").EnumerateArray());
+
+        using var archiveJobVerifyResponse = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/authorization-audit/archive-jobs/{archiveJobId}/verify",
+            new { expectedSha256 = (string?)null });
+        Assert.Equal(HttpStatusCode.OK, archiveJobVerifyResponse.StatusCode);
+        using var archiveJobVerify = await JsonDocument.ParseAsync(await archiveJobVerifyResponse.Content.ReadAsStreamAsync());
+        Assert.True(archiveJobVerify.RootElement.GetProperty("isValid").GetBoolean());
+
+        // Tenantë³„ ì˜ˆì•½ ì •ì±…ì„ ì¡°íšŒí•˜ê³  ì‹¤í–‰ ì£¼ê¸°ì™€ í™œì„± ìƒíƒœë¥¼ ë³€ê²½í•©ë‹ˆë‹¤.
+        using var scheduleGetResponse = await client.GetAsync(
+            $"/api/platform/tenants/{tenantId}/authorization-audit/archive-schedule");
+        Assert.Equal(HttpStatusCode.OK, scheduleGetResponse.StatusCode);
+        using var scheduleDefault = await JsonDocument.ParseAsync(await scheduleGetResponse.Content.ReadAsStreamAsync());
+        Assert.False(scheduleDefault.RootElement.GetProperty("isEnabled").GetBoolean());
+
+        using var scheduleUpdateResponse = await client.PutAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/authorization-audit/archive-schedule",
+            new { intervalHours = 24, isEnabled = true });
+        Assert.Equal(HttpStatusCode.OK, scheduleUpdateResponse.StatusCode);
+        using var scheduleUpdated = await JsonDocument.ParseAsync(await scheduleUpdateResponse.Content.ReadAsStreamAsync());
+        Assert.True(scheduleUpdated.RootElement.GetProperty("isEnabled").GetBoolean());
+        Assert.Equal(24, scheduleUpdated.RootElement.GetProperty("intervalHours").GetInt32());
+
+        using var invalidScheduleResponse = await client.PutAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/authorization-audit/archive-schedule",
+            new { intervalHours = 800, isEnabled = true });
+        Assert.Equal(HttpStatusCode.BadRequest, invalidScheduleResponse.StatusCode);
+
+        // Tenantë³„ ê°ì‚¬ ë³´ì¡´ ì •ì±…ì„ ì¡°íšŒí•˜ê³  ë²•ì  ë³´ì¡´ ìƒíƒœë¥¼ ë³€ê²½í•©ë‹ˆë‹¤.
+        using var retentionGetResponse = await client.GetAsync(
+            $"/api/platform/tenants/{tenantId}/authorization-audit/retention");
+        Assert.Equal(HttpStatusCode.OK, retentionGetResponse.StatusCode);
+        using var retentionDefault = await JsonDocument.ParseAsync(await retentionGetResponse.Content.ReadAsStreamAsync());
+        Assert.Equal(365, retentionDefault.RootElement.GetProperty("retentionDays").GetInt32());
+
+        using var retentionUpdateResponse = await client.PutAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/authorization-audit/retention", new
+            {
+                retentionDays = 730,
+                isLegalHold = true,
+                legalHoldReason = "ë³´ì•ˆ ì‚¬ê³  ì¡°ì‚¬ ë³´ì¡´"
+            });
+        Assert.Equal(HttpStatusCode.OK, retentionUpdateResponse.StatusCode);
+        using var retentionUpdated = await JsonDocument.ParseAsync(await retentionUpdateResponse.Content.ReadAsStreamAsync());
+        Assert.True(retentionUpdated.RootElement.GetProperty("isLegalHold").GetBoolean());
+        Assert.Equal(730, retentionUpdated.RootElement.GetProperty("retentionDays").GetInt32());
+
+        using var invalidRetentionResponse = await client.PutAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/authorization-audit/retention", new
+            {
+                retentionDays = 10,
+                isLegalHold = false,
+                legalHoldReason = (string?)null
+            });
+        Assert.Equal(HttpStatusCode.BadRequest, invalidRetentionResponse.StatusCode);
+
+    }
+
+    /// <summary>ì¡´ì¬í•˜ì§€ ì•ŠëŠ” ê°ì‚¬ ì•„ì¹´ì´ë¸Œ ê²€ì¦ ìš”ì²­ì´ ê³µí†µ ì˜¤ë¥˜ ê³„ì•½ì„ ë°˜í™˜í•˜ëŠ”ì§€ í™•ì¸í•©ë‹ˆë‹¤.</summary>
+    [Fact]
+    public async Task MissingAuthorizationAuditArchiveReturnsStandardNotFoundError()
+    {
+        using var factory = new ApiHostFactory();
+        using var client = factory.CreateClient();
+        client.DefaultRequestHeaders.Add("X-Test-Subject", "archive-admin");
+        client.DefaultRequestHeaders.Add("X-Test-Role", "platform_admin");
+
+        using var tenantResponse = await client.PostAsJsonAsync("/api/platform/tenants", new
+        {
+            code = $"ARCHIVE-{Guid.NewGuid():N}"[..14],
+            name = "ê°ì‚¬ ì•„ì¹´ì´ë¸Œ ì˜¤ë¥˜ ê³„ì•½ í…ŒìŠ¤íŠ¸ Tenant"
+        });
+        Assert.Equal(HttpStatusCode.Created, tenantResponse.StatusCode);
+        var tenantId = await ReadIdAsync(tenantResponse);
+
+        Assert.Equal(HttpStatusCode.NoContent,
+            (await client.PostAsync($"/api/platform/tenants/{tenantId}/activate", content: null)).StatusCode);
+        Assert.Equal(HttpStatusCode.Created,
+            (await client.PostAsJsonAsync($"/api/platform/tenants/{tenantId}/memberships", new
+            {
+                subjectId = "archive-admin",
+                role = "Administrator"
+            })).StatusCode);
+
+        client.DefaultRequestHeaders.Remove("X-Test-Role");
+        client.DefaultRequestHeaders.Remove("X-Test-Subject");
+        client.DefaultRequestHeaders.Add("X-Test-Subject", "archive-admin");
+        client.DefaultRequestHeaders.Add("X-Tenant-Id", tenantId.ToString());
+
+        using var response = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/authorization-audit/archives/{Guid.NewGuid()}/verify",
+            new { expectedSha256 = (string?)null });
+
+        Assert.Equal(HttpStatusCode.NotFound, response.StatusCode);
+        using var document = JsonDocument.Parse(await response.Content.ReadAsStringAsync());
+        Assert.Equal("authorization.audit.archive.not_found", document.RootElement.GetProperty("code").GetString());
+        Assert.False(document.RootElement.TryGetProperty("reasonCode", out _));
+        Assert.Equal("Tenant ë²”ìœ„ì—ì„œ ê°ì‚¬ ì•„ì¹´ì´ë¸Œë¥¼ ì°¾ì„ ìˆ˜ ì—†ìŠµë‹ˆë‹¤.",
+            document.RootElement.GetProperty("description").GetString());
+    }
+
+    [Fact]
+    public async Task DataSetManagementApiEnforcesTenantScopeAndPersistsMetadata()
+    {
+        using var factory = new ApiHostFactory();
+        using var client = factory.CreateClient();
+
+        using var anonymous = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{Guid.NewGuid()}/datasets",
+            new { organizationId = Guid.NewGuid(), projectId = Guid.NewGuid(), name = "anonymous" });
+        Assert.Equal(HttpStatusCode.Unauthorized, anonymous.StatusCode);
+
+        client.DefaultRequestHeaders.Add("X-Test-Subject", "platform-admin");
+        client.DefaultRequestHeaders.Add("X-Test-Role", "platform_admin");
+        var suffix = Guid.NewGuid().ToString("N")[..8];
+        using var tenantResponse = await client.PostAsJsonAsync("/api/platform/tenants", new
+        {
+            code = $"DS-{suffix}",
+            name = "DataSet API í…ŒìŠ¤íŠ¸ Tenant"
+        });
+        Assert.Equal(HttpStatusCode.Created, tenantResponse.StatusCode);
+        var tenantId = await ReadIdAsync(tenantResponse);
+
+        using var activation = await client.PostAsync($"/api/platform/tenants/{tenantId}/activate", null);
+        Assert.Equal(HttpStatusCode.NoContent, activation.StatusCode);
+        using var membership = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/memberships",
+            new { subjectId = "dataset-admin", role = "Administrator" });
+        Assert.Equal(HttpStatusCode.Created, membership.StatusCode);
+        using var memberMembership = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/memberships",
+            new { subjectId = "dataset-member", role = "Member" });
+        Assert.Equal(HttpStatusCode.Created, memberMembership.StatusCode);
+
+        client.DefaultRequestHeaders.Remove("X-Test-Subject");
+        client.DefaultRequestHeaders.Remove("X-Test-Role");
+        client.DefaultRequestHeaders.Add("X-Test-Subject", "dataset-admin");
+        client.DefaultRequestHeaders.Add("X-Tenant-Id", tenantId.ToString());
+
+        using var organization = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/organizations",
+            new { code = $"ORG-{suffix}", name = "DataSet ì¡°ì§" });
+        Assert.Equal(HttpStatusCode.Created, organization.StatusCode);
+        var organizationId = await ReadIdAsync(organization);
+
+        using var project = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/organizations/{organizationId}/projects",
+            new { code = $"PRJ-{suffix}", name = "DataSet í”„ë¡œì íŠ¸" });
+        Assert.Equal(HttpStatusCode.Created, project.StatusCode);
+        var projectId = await ReadIdAsync(project);
+
+        using var invalidScope = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/datasets",
+            new { organizationId = Guid.NewGuid(), projectId, name = "ì˜ëª»ëœ ì†Œìœ  ë²”ìœ„" });
+        Assert.Equal(HttpStatusCode.BadRequest, invalidScope.StatusCode);
+
+        using var invalidAdapter = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/datasets",
+            new { organizationId, projectId, name = "ì˜ëª»ëœ ì €ì¥ì†Œ ì–´ëŒ‘í„°", storageAdapter = (string?)null });
+        Assert.Equal(HttpStatusCode.BadRequest, invalidAdapter.StatusCode);
+        using var invalidAdapterDocument = await JsonDocument.ParseAsync(
+            await invalidAdapter.Content.ReadAsStreamAsync());
+        Assert.Equal("dataset.validation", invalidAdapterDocument.RootElement.GetProperty("code").GetString());
+
+        using var unavailableAdapter = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/datasets",
+            new { organizationId, projectId, name = "êµ¬í˜„ë˜ì§€ ì•Šì€ ì €ì¥ì†Œ ì–´ëŒ‘í„°", storageAdapter = "duckdb" });
+        Assert.Equal(HttpStatusCode.BadRequest, unavailableAdapter.StatusCode);
+        using var unavailableAdapterDocument = await JsonDocument.ParseAsync(
+            await unavailableAdapter.Content.ReadAsStreamAsync());
+        Assert.Equal("dataset.adapter_unavailable", unavailableAdapterDocument.RootElement.GetProperty("code").GetString());
+
+        await using (var contentScope = factory.Services.CreateAsyncScope())
+        {
+            var contentUsage = contentScope.ServiceProvider
+                .GetRequiredService<IDataSetTenantStorageUsageReader>();
+            var usage = await contentUsage.GetTenantUsageAsync(tenantId);
+            Assert.Equal(0, usage.TenantBytes);
+            Assert.Equal(0, usage.TenantDataSetCount);
+        }
+
+        using var create = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/datasets",
+            new { organizationId, projectId, name = "ê³ ê° ì›ì²œ ë°ì´í„°", storageAdapter = "sqlite" });
+        Assert.Equal(HttpStatusCode.Created, create.StatusCode);
+        using var createdDocument = await JsonDocument.ParseAsync(await create.Content.ReadAsStreamAsync());
+        var dataSetId = createdDocument.RootElement.GetProperty("id").GetGuid();
+        Assert.Equal("Draft", createdDocument.RootElement.GetProperty("status").GetString());
+
+        using var emptyActivation = await client.PostAsync(
+            $"/api/platform/tenants/{tenantId}/datasets/{dataSetId}/activate", null);
+        Assert.Equal(HttpStatusCode.Conflict, emptyActivation.StatusCode);
+
+        using var addSchema = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/datasets/{dataSetId}/schemas",
+            new { schemaJson = "{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\"}}}" });
+        Assert.True(addSchema.StatusCode == HttpStatusCode.Created,
+            await addSchema.Content.ReadAsStringAsync());
+
+        using var activationAfterSchema = await client.PostAsync(
+            $"/api/platform/tenants/{tenantId}/datasets/{dataSetId}/activate", null);
+        Assert.Equal(HttpStatusCode.NoContent, activationAfterSchema.StatusCode);
+
+        const string payload = "EDAN Tensor DataSet content round-trip";
+        using var uploadContent = new ByteArrayContent(global::System.Text.Encoding.UTF8.GetBytes(payload));
+        uploadContent.Headers.ContentType = new global::System.Net.Http.Headers.MediaTypeHeaderValue("application/octet-stream");
+        using var upload = await client.PostAsync(
+            $"/api/platform/tenants/{tenantId}/datasets/{dataSetId}/content", uploadContent);
+        Assert.Equal(HttpStatusCode.NoContent, upload.StatusCode);
+
+        using var download = await client.GetAsync(
+            $"/api/platform/tenants/{tenantId}/datasets/{dataSetId}/content");
+        Assert.Equal(HttpStatusCode.OK, download.StatusCode);
+        Assert.Equal(payload, await download.Content.ReadAsStringAsync());
+
+        using var usageResponse = await client.GetAsync(
+            $"/api/platform/tenants/{tenantId}/datasets/{dataSetId}/usage");
+        Assert.Equal(HttpStatusCode.OK, usageResponse.StatusCode);
+        using var usageDocument = await JsonDocument.ParseAsync(await usageResponse.Content.ReadAsStreamAsync());
+        Assert.Equal(global::System.Text.Encoding.UTF8.GetByteCount(payload),
+            usageDocument.RootElement.GetProperty("tenantBytes").GetInt64());
+        Assert.Equal(1, usageDocument.RootElement.GetProperty("tenantDataSetCount").GetInt64());
+        Assert.Equal(global::System.Text.Encoding.UTF8.GetByteCount(payload),
+            usageDocument.RootElement.GetProperty("organizationBytes").GetInt64());
+        Assert.Equal(1, usageDocument.RootElement.GetProperty("organizationDataSetCount").GetInt64());
+        Assert.Equal(global::System.Text.Encoding.UTF8.GetByteCount(payload),
+            usageDocument.RootElement.GetProperty("projectBytes").GetInt64());
+        Assert.Equal(1, usageDocument.RootElement.GetProperty("projectDataSetCount").GetInt64());
+        Assert.Equal(global::System.Text.Encoding.UTF8.GetByteCount(payload),
+            usageDocument.RootElement.GetProperty("dataSetBytes").GetInt64());
+        Assert.Equal(50, usageDocument.RootElement.GetProperty("limits").GetProperty("tenantLimitBytes").GetInt64());
+
+        using var quotaExceededContent = new ByteArrayContent(new byte[51]);
+        using var quotaExceededUpload = await client.PostAsync(
+            $"/api/platform/tenants/{tenantId}/datasets/{dataSetId}/content", quotaExceededContent);
+        Assert.Equal(HttpStatusCode.Conflict, quotaExceededUpload.StatusCode);
+        using var quotaExceededDocument = await JsonDocument.ParseAsync(await quotaExceededUpload.Content.ReadAsStreamAsync());
+        Assert.Equal("dataset.quota_exceeded", quotaExceededDocument.RootElement.GetProperty("code").GetString());
+
+        using var oversizedContent = new ByteArrayContent(new byte[1025]);
+        using var oversizedUpload = await client.PostAsync(
+            $"/api/platform/tenants/{tenantId}/datasets/{dataSetId}/content", oversizedContent);
+        Assert.Equal(HttpStatusCode.RequestEntityTooLarge, oversizedUpload.StatusCode);
+        using var get = await client.GetAsync($"/api/platform/tenants/{tenantId}/datasets/{dataSetId}");
+        Assert.Equal(HttpStatusCode.OK, get.StatusCode);
+        using var dataSetDocument = await JsonDocument.ParseAsync(await get.Content.ReadAsStreamAsync());
+        var dataSet = dataSetDocument.RootElement;
+        Assert.Equal(tenantId, dataSet.GetProperty("tenantId").GetGuid());
+        Assert.Equal(organizationId, dataSet.GetProperty("organizationId").GetGuid());
+        Assert.Equal(projectId, dataSet.GetProperty("projectId").GetGuid());
+        Assert.Equal("Active", dataSet.GetProperty("status").GetString());
+        Assert.Equal(1, dataSet.GetProperty("currentSchemaVersion").GetInt32());
+        Assert.Single(dataSet.GetProperty("schemaRevisions").EnumerateArray());
+        Assert.False(dataSet.TryGetProperty("storageReference", out _));
+
+        using var otherTenantAccess = await client.GetAsync(
+            $"/api/platform/tenants/{Guid.NewGuid()}/datasets/{dataSetId}");
+        Assert.Equal(HttpStatusCode.Forbidden, otherTenantAccess.StatusCode);
+
+
+        client.DefaultRequestHeaders.Remove("X-Test-Subject");
+        client.DefaultRequestHeaders.Add("X-Test-Subject", "dataset-member");
+        using var memberCreate = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/datasets",
+            new { organizationId, projectId, name = "ê¶Œí•œ ì—†ëŠ” DataSet ìƒì„±" });
+        Assert.Equal(HttpStatusCode.Forbidden, memberCreate.StatusCode);        using var memberRead = await client.GetAsync(
+            $"/api/platform/tenants/{tenantId}/datasets/{dataSetId}/content");
+        Assert.Equal(HttpStatusCode.OK, memberRead.StatusCode);
+        using var memberUploadContent = new ByteArrayContent(global::System.Text.Encoding.UTF8.GetBytes("unauthorized"));
+        using var memberUpload = await client.PostAsync(
+            $"/api/platform/tenants/{tenantId}/datasets/{dataSetId}/content", memberUploadContent);
+        Assert.Equal(HttpStatusCode.Forbidden, memberUpload.StatusCode);
+    }
+
+    [Fact]
+    public async Task DataSetValidationApiCreatesProfileAndIdempotentWorkerExecution()
+    {
+        using var factory = new ApiHostFactory();
+        using var client = factory.CreateClient();
+        client.DefaultRequestHeaders.Add("X-Test-Subject", "platform-admin");
+        client.DefaultRequestHeaders.Add("X-Test-Role", "platform_admin");
+        var suffix = Guid.NewGuid().ToString("N")[..8];
+
+        using var tenantResponse = await client.PostAsJsonAsync("/api/platform/tenants", new
+        {
+            code = $"DV-{suffix}", name = "DataSet ê²€ì¦ Tenant"
+        });
+        var tenantId = await ReadIdAsync(tenantResponse);
+        Assert.Equal(HttpStatusCode.Created, tenantResponse.StatusCode);
+        Assert.Equal(HttpStatusCode.NoContent,
+            (await client.PostAsync($"/api/platform/tenants/{tenantId}/activate", null)).StatusCode);
+        Assert.Equal(HttpStatusCode.Created,
+            (await client.PostAsJsonAsync($"/api/platform/tenants/{tenantId}/memberships",
+                new { subjectId = "validation-admin", role = "Administrator" })).StatusCode);
+
+        using var scope = factory.Services.CreateScope();
+        var workerDb = scope.ServiceProvider.GetRequiredService<WorkerDbContext>();
+        var validationTaskType = new WorkerTaskTypeCatalogEntry(
+            DataSetValidationTaskContract.TaskType, "DataSet ê²€ì¦ v1", DateTimeOffset.UtcNow);
+        workerDb.WorkerTaskTypes.Add(validationTaskType);
+        await workerDb.SaveChangesAsync();
+
+        client.DefaultRequestHeaders.Remove("X-Test-Subject");
+        client.DefaultRequestHeaders.Remove("X-Test-Role");
+        client.DefaultRequestHeaders.Add("X-Test-Subject", "validation-admin");
+        client.DefaultRequestHeaders.Add("X-Tenant-Id", tenantId.ToString());
+        var organizationId = Guid.NewGuid();
+        var projectId = Guid.NewGuid();
+
+        // í”Œë«í¼ ì†Œìœ  ë²”ìœ„ëŠ” í…ŒìŠ¤íŠ¸ ë°ì´í„°ë² ì´ìŠ¤ì— ì§ì ‘ êµ¬ì„±í•˜ì—¬ ê²€ì¦ API ê²½ê³„ë§Œ í™•ì¸í•©ë‹ˆë‹¤.
+        var platformDb = scope.ServiceProvider.GetRequiredService<PlatformDbContext>();
+        var organization = Organization.Create(new OrganizationId(organizationId), new TenantId(tenantId), new OrganizationCode($"ORG-{suffix}"), "ê²€ì¦ ì¡°ì§");
+        platformDb.Organizations.Add(organization);
+        var project = Project.Create(new ProjectId(projectId), new TenantId(tenantId), organization.Id, new ProjectCode($"PRJ-{suffix}"), "ê²€ì¦ í”„ë¡œì íŠ¸");
+        platformDb.Projects.Add(project);
+        await platformDb.SaveChangesAsync();
+
+        using var dataSetResponse = await client.PostAsJsonAsync($"/api/platform/tenants/{tenantId}/datasets",
+            new { organizationId, projectId, name = "ê²€ì¦ ì›ì²œ", contentFormat = "csv" });
+        Assert.Equal(HttpStatusCode.Created, dataSetResponse.StatusCode);
+        using var dataSetJson = await JsonDocument.ParseAsync(await dataSetResponse.Content.ReadAsStreamAsync());
+        var dataSetId = dataSetJson.RootElement.GetProperty("id").GetGuid();
+
+        Assert.Equal(HttpStatusCode.Created, (await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/datasets/{dataSetId}/schemas",
+            new { schemaJson = "{\"type\":\"object\"}" })).StatusCode);
+        Assert.Equal(HttpStatusCode.NoContent,
+            (await client.PostAsync($"/api/platform/tenants/{tenantId}/datasets/{dataSetId}/activate", null)).StatusCode);
+        using var content = new StringContent("id,name\n1,alpha\n1,beta\n", Encoding.UTF8, "text/csv");
+        Assert.Equal(HttpStatusCode.NoContent,
+            (await client.PostAsync($"/api/platform/tenants/{tenantId}/datasets/{dataSetId}/content", content)).StatusCode);
+
+        using var profileResponse = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/datasets/validation-profiles",
+            new { name = "ê¸°ë³¸ ê²€ì¦", definitionJson = "{\"fields\":[{\"name\":\"id\",\"type\":\"integer\",\"required\":true}],\"duplicateSets\":[{\"fields\":[\"id\"]}]}" });
+        Assert.Equal(HttpStatusCode.Created, profileResponse.StatusCode);
+        using var profileJson = await JsonDocument.ParseAsync(await profileResponse.Content.ReadAsStreamAsync());
+        var profileId = profileJson.RootElement.GetProperty("id").GetGuid();
+
+        using var execute = new HttpRequestMessage(HttpMethod.Post,
+            $"/api/platform/tenants/{tenantId}/datasets/{dataSetId}/validations")
+        {
+            Content = JsonContent.Create(new { expectedDataSetVersion = 3, schemaVersion = 1, profileId, profileRevision = 1 })
+        };
+        execute.Headers.Add("Idempotency-Key", "validation-integration-1");
+        using var executionResponse = await client.SendAsync(execute);
+        Assert.Equal(HttpStatusCode.Accepted, executionResponse.StatusCode);
+        using var executionJson = await JsonDocument.ParseAsync(await executionResponse.Content.ReadAsStreamAsync());
+        var executionId = executionJson.RootElement.GetProperty("execution").GetProperty("id").GetGuid();
+        var workerTaskId = executionJson.RootElement.GetProperty("workerTaskId").GetGuid();
+
+        using var duplicate = new HttpRequestMessage(HttpMethod.Post,
+            $"/api/platform/tenants/{tenantId}/datasets/{dataSetId}/validations")
+        {
+            Content = JsonContent.Create(new { expectedDataSetVersion = 3, schemaVersion = 1, profileId, profileRevision = 1 })
+        };
+        duplicate.Headers.Add("Idempotency-Key", "validation-integration-1");
+        using var duplicateResponse = await client.SendAsync(duplicate);
+        Assert.Equal(HttpStatusCode.Accepted, duplicateResponse.StatusCode);
+        using var duplicateJson = await JsonDocument.ParseAsync(await duplicateResponse.Content.ReadAsStreamAsync());
+        Assert.Equal(executionId, duplicateJson.RootElement.GetProperty("execution").GetProperty("id").GetGuid());
+        Assert.False(duplicateJson.RootElement.GetProperty("created").GetBoolean());
+
+        using var conflicting = new HttpRequestMessage(HttpMethod.Post,
+            $"/api/platform/tenants/{tenantId}/datasets/{dataSetId}/validations")
+        {
+            Content = JsonContent.Create(new { expectedDataSetVersion = 2, schemaVersion = 1, profileId, profileRevision = 1 })
+        };
+        conflicting.Headers.Add("Idempotency-Key", "validation-integration-1");
+        using var conflictingResponse = await client.SendAsync(conflicting);
+        Assert.Equal(HttpStatusCode.Conflict, conflictingResponse.StatusCode);
+
+        await using var validationScope = factory.Services.CreateAsyncScope();
+        var dataSetDb = validationScope.ServiceProvider.GetRequiredService<DataSetDbContext>();
+        Assert.Equal(1, await dataSetDb.ValidationExecutions.CountAsync(
+            execution => execution.TenantId == tenantId
+                && execution.IdempotencyKey == "validation-integration-1"));
+
+        using var status = await client.GetAsync($"/api/platform/tenants/{tenantId}/datasets/validations/{executionId}");
+        Assert.Equal(HttpStatusCode.OK, status.StatusCode);
+        using var statusJson = await JsonDocument.ParseAsync(await status.Content.ReadAsStreamAsync());
+        Assert.Equal("Queued", statusJson.RootElement.GetProperty("status").GetString());
+
+        var handler = new DataSetValidationTaskHandler(
+            factory.Services.GetRequiredService<IServiceScopeFactory>());
+        using var cancelledStart = new CancellationTokenSource();
+        cancelledStart.Cancel();
+        var cancelledTask = WorkerTask.Create(tenantId, DataSetValidationTaskContract.TaskType,
+            "validation-cancelled-start", DataSetValidationTaskContract.CreatePayloadReference(executionId),
+            DateTimeOffset.UtcNow);
+        await Assert.ThrowsAnyAsync<OperationCanceledException>(() =>
+            handler.StartAsync(cancelledTask, cancelledStart.Token));
+
+        var coordinator = new WorkerTaskExecutionCoordinator(
+            new WorkerTaskRepository(workerDb),
+            new WorkerTaskHandlerRegistry([
+                new WorkerTaskHandlerRegistration(DataSetValidationTaskContract.TaskType, handler)
+            ]),
+            new SuccessfulLeaseRenewer(),
+            new WorkerExecutionRegistry(),
+            TimeProvider.System);
+
+        var workerOutcome = await coordinator.ExecuteAsync(
+            tenantId, workerTaskId, "integration-worker", TimeSpan.FromMinutes(5));
+        Assert.Equal(WorkerTaskExecutionOutcome.Succeeded, workerOutcome);
+
+        await using var completedScope = factory.Services.CreateAsyncScope();
+        var completedWorkerDb = completedScope.ServiceProvider.GetRequiredService<WorkerDbContext>();
+        var completedTask = await completedWorkerDb.WorkerTasks.SingleAsync(task => task.Id == workerTaskId);
+        Assert.Equal(WorkerTaskStatus.Succeeded, completedTask.Status);
+        var completedDataSetDb = completedScope.ServiceProvider.GetRequiredService<DataSetDbContext>();
+        var completedExecution = await completedDataSetDb.ValidationExecutions
+            .SingleAsync(item => item.Id == executionId);
+        Assert.Equal("Invalid", completedExecution.Status);
+        Assert.True(completedExecution.ErrorCount > 0);
+        Assert.Equal(2, completedExecution.ProcessedRecords);
+
+        using var details = await client.GetAsync(
+            $"/api/platform/tenants/{tenantId}/datasets/validations/{executionId}/details");
+        Assert.Equal(HttpStatusCode.OK, details.StatusCode);
+        using var detailsJson = await JsonDocument.ParseAsync(await details.Content.ReadAsStreamAsync());
+        var detailItems = detailsJson.RootElement.GetProperty("items").EnumerateArray().ToArray();
+        Assert.NotEmpty(detailItems);
+        Assert.All(detailItems, item =>
+        {
+            var message = item.GetProperty("message").GetString();
+            Assert.DoesNotContain("alpha", message, StringComparison.Ordinal);
+            Assert.DoesNotContain("beta", message, StringComparison.Ordinal);
+        });
+
+        using var invalidDetailsQuery = await client.GetAsync(
+            $"/api/platform/tenants/{tenantId}/datasets/validations/{executionId}/details?skip=0&take=501");
+        Assert.Equal(HttpStatusCode.BadRequest, invalidDetailsQuery.StatusCode);
+        Assert.Equal("dataset.validation.invalid_query", await ReadErrorCodeAsync(invalidDetailsQuery));
+
+        using var delete = await client.DeleteAsync(
+            $"/api/platform/tenants/{tenantId}/datasets/validations/{executionId}");
+        Assert.Equal(HttpStatusCode.NoContent, delete.StatusCode);
+        using var deleted = await client.GetAsync(
+            $"/api/platform/tenants/{tenantId}/datasets/validations/{executionId}");
+        Assert.Equal(HttpStatusCode.NotFound, deleted.StatusCode);
+
+        using var changedInput = new HttpRequestMessage(HttpMethod.Post,
+            $"/api/platform/tenants/{tenantId}/datasets/{dataSetId}/validations")
+        {
+            Content = JsonContent.Create(new
+            {
+                expectedDataSetVersion = 3, schemaVersion = 1, profileId, profileRevision = 1
+            })
+        };
+        changedInput.Headers.Add("Idempotency-Key", "validation-input-changed-1");
+        using var changedInputResponse = await client.SendAsync(changedInput);
+        Assert.Equal(HttpStatusCode.Accepted, changedInputResponse.StatusCode);
+        using var changedInputJson = await JsonDocument.ParseAsync(
+            await changedInputResponse.Content.ReadAsStreamAsync());
+        var changedExecutionId = changedInputJson.RootElement.GetProperty("execution").GetProperty("id").GetGuid();
+        var changedWorkerTaskId = changedInputJson.RootElement.GetProperty("workerTaskId").GetGuid();
+
+        Assert.Equal(HttpStatusCode.Created, (await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/datasets/{dataSetId}/schemas",
+            new { schemaJson = "{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"integer\"}}}" })).StatusCode);
+
+        var changedOutcome = await coordinator.ExecuteAsync(
+            tenantId, changedWorkerTaskId, "integration-worker", TimeSpan.FromMinutes(5));
+        Assert.Equal(WorkerTaskExecutionOutcome.Succeeded, changedOutcome);
+        await using var changedScope = factory.Services.CreateAsyncScope();
+        var changedDataSetDb = changedScope.ServiceProvider.GetRequiredService<DataSetDbContext>();
+        var changedExecution = await changedDataSetDb.ValidationExecutions
+            .SingleAsync(item => item.Id == changedExecutionId);
+        Assert.Equal("Failed", changedExecution.Status);
+        Assert.Equal("dataset.validation.input_changed", changedExecution.FailureCode);
+        Assert.NotNull(changedExecution.FailureMessage);
+        Assert.Equal(HttpStatusCode.NoContent, (await client.DeleteAsync(
+            $"/api/platform/tenants/{tenantId}/datasets/validations/{changedExecutionId}")).StatusCode);
+
+        workerDb.WorkerTaskTypes.Remove(validationTaskType);
+        await workerDb.SaveChangesAsync();
+        using var unavailable = new HttpRequestMessage(HttpMethod.Post,
+            $"/api/platform/tenants/{tenantId}/datasets/{dataSetId}/validations")
+        {
+            Content = JsonContent.Create(new
+            {
+                expectedDataSetVersion = 4, schemaVersion = 1, profileId, profileRevision = 1
+            })
+        };
+        unavailable.Headers.Add("Idempotency-Key", "validation-type-unavailable-1");
+        using var unavailableResponse = await client.SendAsync(unavailable);
+        Assert.Equal(HttpStatusCode.ServiceUnavailable, unavailableResponse.StatusCode);
+        await using var unavailableScope = factory.Services.CreateAsyncScope();
+        var unavailableDb = unavailableScope.ServiceProvider.GetRequiredService<DataSetDbContext>();
+        Assert.Equal(0, await unavailableDb.ValidationExecutions.CountAsync(
+            execution => execution.TenantId == tenantId
+                && execution.IdempotencyKey == "validation-type-unavailable-1"));
+    }
+
+    [Fact]
+    public async Task ExternalDeliveryApiUsesOpaqueReferenceAndIdempotencyBoundary()
+    {
+        using var factory = new ApiHostFactory();
+        using var client = factory.CreateClient();
+        client.DefaultRequestHeaders.Add("X-Test-Subject", "platform-admin");
+        client.DefaultRequestHeaders.Add("X-Test-Role", "platform_admin");
+        var suffix = Guid.NewGuid().ToString("N")[..8];
+        using var tenantResponse = await client.PostAsJsonAsync("/api/platform/tenants", new
+        {
+            code = $"ED-{suffix}", name = "ì™¸ë¶€ ì „ë‹¬ Tenant"
+        });
+        Assert.Equal(HttpStatusCode.Created, tenantResponse.StatusCode);
+        var tenantId = await ReadIdAsync(tenantResponse);
+        Assert.Equal(HttpStatusCode.NoContent,
+            (await client.PostAsync($"/api/platform/tenants/{tenantId}/activate", null)).StatusCode);
+        Assert.Equal(HttpStatusCode.Created,
+            (await client.PostAsJsonAsync($"/api/platform/tenants/{tenantId}/memberships",
+                new { subjectId = "delivery-admin", role = "Administrator" })).StatusCode);
+
+        await using var scope = factory.Services.CreateAsyncScope();
+        var workerDb = scope.ServiceProvider.GetRequiredService<WorkerDbContext>();
+        workerDb.WorkerTaskTypes.Add(new WorkerTaskTypeCatalogEntry(
+            EDAN.Tensor.Worker.Application.ExternalDelivery.ExternalDeliveryTaskContract.TaskType,
+            "ì™¸ë¶€ ì „ë‹¬ v1", DateTimeOffset.UtcNow));
+        await workerDb.SaveChangesAsync();
+
+        client.DefaultRequestHeaders.Remove("X-Test-Subject");
+        client.DefaultRequestHeaders.Remove("X-Test-Role");
+        client.DefaultRequestHeaders.Add("X-Test-Subject", "delivery-admin");
+        client.DefaultRequestHeaders.Add("X-Tenant-Id", tenantId.ToString());
+        using var request = new HttpRequestMessage(HttpMethod.Post,
+            $"/api/platform/tenants/{tenantId}/worker/deliveries")
+        {
+            Content = JsonContent.Create(new
+            {
+                targetUri = "http://127.0.0.1:4567/receiver",
+                payload = new { secret = "must-not-be-returned" },
+                maxAttempts = 3
+            })
+        };
+        request.Headers.Add("Idempotency-Key", "delivery-api-1");
+        using var response = await client.SendAsync(request);
+        Assert.Equal(HttpStatusCode.Accepted, response.StatusCode);
+        var responseText = await response.Content.ReadAsStringAsync();
+        Assert.DoesNotContain("must-not-be-returned", responseText, StringComparison.Ordinal);
+        using var document = JsonDocument.Parse(responseText);
+        var deliveryId = document.RootElement.GetProperty("delivery").GetProperty("id").GetGuid();
+
+        using var duplicate = new HttpRequestMessage(HttpMethod.Post,
+            $"/api/platform/tenants/{tenantId}/worker/deliveries")
+        {
+            Content = JsonContent.Create(new
+            {
+                targetUri = "http://127.0.0.1:4567/receiver",
+                payload = new { secret = "must-not-be-returned" },
+                maxAttempts = 3
+            })
+        };
+        duplicate.Headers.Add("Idempotency-Key", "delivery-api-1");
+        using var duplicateResponse = await client.SendAsync(duplicate);
+        Assert.Equal(HttpStatusCode.Accepted, duplicateResponse.StatusCode);
+        using var duplicateDocument = JsonDocument.Parse(await duplicateResponse.Content.ReadAsStringAsync());
+        Assert.Equal(deliveryId, duplicateDocument.RootElement.GetProperty("delivery").GetProperty("id").GetGuid());
+
+        using var status = await client.GetAsync($"/api/platform/tenants/{tenantId}/worker/deliveries/{deliveryId}");
+        Assert.Equal(HttpStatusCode.OK, status.StatusCode);
+    }
+
+    [Fact]
+    public async Task ExternalDeliveryWorkerConflictRemovesOnlyNewPendingDelivery()
+    {
+        using var factory = new ApiHostFactory();
+        using var client = factory.CreateClient();
+        client.DefaultRequestHeaders.Add("X-Test-Subject", "platform-admin");
+        client.DefaultRequestHeaders.Add("X-Test-Role", "platform_admin");
+        var suffix = Guid.NewGuid().ToString("N")[..8];
+        using var tenantResponse = await client.PostAsJsonAsync("/api/platform/tenants", new
+        {
+            code = $"EDC-{suffix}", name = "ì™¸ë¶€ ì „ë‹¬ ì¶©ëŒ Tenant"
+        });
+        Assert.Equal(HttpStatusCode.Created, tenantResponse.StatusCode);
+        var tenantId = await ReadIdAsync(tenantResponse);
+        Assert.Equal(HttpStatusCode.NoContent,
+            (await client.PostAsync($"/api/platform/tenants/{tenantId}/activate", null)).StatusCode);
+        Assert.Equal(HttpStatusCode.Created,
+            (await client.PostAsJsonAsync($"/api/platform/tenants/{tenantId}/memberships",
+                new { subjectId = "delivery-conflict-admin", role = "Administrator" })).StatusCode);
+
+        const string idempotencyKey = "delivery-worker-conflict-1";
+        await using (var scope = factory.Services.CreateAsyncScope())
+        {
+            var workerDb = scope.ServiceProvider.GetRequiredService<WorkerDbContext>();
+            workerDb.WorkerTaskTypes.Add(new WorkerTaskTypeCatalogEntry(
+                EDAN.Tensor.Worker.Application.ExternalDelivery.ExternalDeliveryTaskContract.TaskType,
+                "ì™¸ë¶€ ì „ë‹¬ v1", DateTimeOffset.UtcNow));
+            workerDb.WorkerTasks.Add(WorkerTask.Create(tenantId, "integration.other", idempotencyKey,
+                "private://conflicting-task", DateTimeOffset.UtcNow, maxAttempts: 3));
+            await workerDb.SaveChangesAsync();
+        }
+
+        client.DefaultRequestHeaders.Remove("X-Test-Subject");
+        client.DefaultRequestHeaders.Remove("X-Test-Role");
+        client.DefaultRequestHeaders.Add("X-Test-Subject", "delivery-conflict-admin");
+        client.DefaultRequestHeaders.Add("X-Tenant-Id", tenantId.ToString());
+        using var request = new HttpRequestMessage(HttpMethod.Post,
+            $"/api/platform/tenants/{tenantId}/worker/deliveries")
+        {
+            Content = JsonContent.Create(new
+            {
+                targetUri = "http://127.0.0.1:4567/receiver",
+                payload = new { eventName = "conflict" },
+                maxAttempts = 3
+            })
+        };
+        request.Headers.Add("Idempotency-Key", idempotencyKey);
+        using var response = await client.SendAsync(request);
+        Assert.Equal(HttpStatusCode.Conflict, response.StatusCode);
+
+        await using var verificationScope = factory.Services.CreateAsyncScope();
+        var verificationDb = verificationScope.ServiceProvider.GetRequiredService<WorkerDbContext>();
+        Assert.Equal(0, await verificationDb.ExternalDeliveries.CountAsync(
+            delivery => delivery.TenantId == tenantId && delivery.IdempotencyKey == idempotencyKey));
+        Assert.Equal(1, await verificationDb.WorkerTasks.CountAsync(
+            task => task.TenantId == tenantId && task.IdempotencyKey == idempotencyKey));
+    }
+
+    [Fact]
+    public async Task ExternalDeliveryUnavailableWorkerTypeRemovesNewPendingDelivery()
+    {
+        using var factory = new ApiHostFactory();
+        using var client = factory.CreateClient();
+        client.DefaultRequestHeaders.Add("X-Test-Subject", "platform-admin");
+        client.DefaultRequestHeaders.Add("X-Test-Role", "platform_admin");
+        var suffix = Guid.NewGuid().ToString("N")[..8];
+        using var tenantResponse = await client.PostAsJsonAsync("/api/platform/tenants", new
+        {
+            code = $"EDU-{suffix}", name = "ì™¸ë¶€ ì „ë‹¬ ìœ í˜• ë¯¸ì‚¬ìš© Tenant"
+        });
+        Assert.Equal(HttpStatusCode.Created, tenantResponse.StatusCode);
+        var tenantId = await ReadIdAsync(tenantResponse);
+        Assert.Equal(HttpStatusCode.NoContent,
+            (await client.PostAsync($"/api/platform/tenants/{tenantId}/activate", null)).StatusCode);
+        Assert.Equal(HttpStatusCode.Created,
+            (await client.PostAsJsonAsync($"/api/platform/tenants/{tenantId}/memberships",
+                new { subjectId = "delivery-unavailable-admin", role = "Administrator" })).StatusCode);
+
+        const string idempotencyKey = "delivery-worker-type-unavailable-1";
+        client.DefaultRequestHeaders.Remove("X-Test-Subject");
+        client.DefaultRequestHeaders.Remove("X-Test-Role");
+        client.DefaultRequestHeaders.Add("X-Test-Subject", "delivery-unavailable-admin");
+        client.DefaultRequestHeaders.Add("X-Tenant-Id", tenantId.ToString());
+        using var request = new HttpRequestMessage(HttpMethod.Post,
+            $"/api/platform/tenants/{tenantId}/worker/deliveries")
+        {
+            Content = JsonContent.Create(new
+            {
+                targetUri = "http://127.0.0.1:4567/receiver",
+                payload = new { eventName = "unavailable" },
+                maxAttempts = 3
+            })
+        };
+        request.Headers.Add("Idempotency-Key", idempotencyKey);
+        using var response = await client.SendAsync(request);
+        Assert.Equal(HttpStatusCode.ServiceUnavailable, response.StatusCode);
+
+        await using var verificationScope = factory.Services.CreateAsyncScope();
+        var verificationDb = verificationScope.ServiceProvider.GetRequiredService<WorkerDbContext>();
+        Assert.Equal(0, await verificationDb.ExternalDeliveries.CountAsync(
+            delivery => delivery.TenantId == tenantId && delivery.IdempotencyKey == idempotencyKey));
+        Assert.Equal(0, await verificationDb.WorkerTasks.CountAsync(
+            task => task.TenantId == tenantId && task.IdempotencyKey == idempotencyKey));
+    }
+
+    /// <summary>Worker DLQì™€ ì‘ì—… ë“±ë¡ APIê°€ ê´€ë¦¬ì ê²½ê³„Â·ë©±ë“±ì„±Â·ì•Œ ìˆ˜ ì—†ëŠ” ì‘ì—… ìœ í˜•ì˜ ì˜¤ë¥˜ ê³„ì•½ì„ ìœ ì§€í•˜ëŠ”ì§€ ê²€ì¦í•©ë‹ˆë‹¤.</summary>
+    [Fact]
+    public async Task WorkerDeadLetterOperationsRequireTenantAdministratorAndPreserveOriginalTask()
+    {
+        using var factory = new ApiHostFactory();
+        using var client = factory.CreateClient();
+        var tenantId = Guid.NewGuid();
+
+        using var anonymous = await client.GetAsync(
+            $"/api/platform/tenants/{tenantId}/worker/dead-letters");
+        Assert.Equal(HttpStatusCode.Unauthorized, anonymous.StatusCode);
+
+        client.DefaultRequestHeaders.Add("X-Test-Subject", "platform-admin");
+        client.DefaultRequestHeaders.Add("X-Test-Role", "platform_admin");
+        var suffix = Guid.NewGuid().ToString("N")[..8];
+        using var tenantResponse = await client.PostAsJsonAsync("/api/platform/tenants", new
+        {
+            code = $"DLQ-{suffix}",
+            name = "DLQ í†µí•© í…ŒìŠ¤íŠ¸ í…Œë„ŒíŠ¸"
+        });
+        Assert.Equal(HttpStatusCode.Created, tenantResponse.StatusCode);
+        tenantId = await ReadIdAsync(tenantResponse);
+        using var activation = await client.PostAsync($"/api/platform/tenants/{tenantId}/activate", null);
+        Assert.Equal(HttpStatusCode.NoContent, activation.StatusCode);
+
+        using var adminMembership = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/memberships",
+            new { subjectId = "worker-admin", role = "Administrator" });
+        Assert.Equal(HttpStatusCode.Created, adminMembership.StatusCode);
+        using var memberMembership = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/memberships",
+            new { subjectId = "worker-member", role = "Member" });
+        Assert.Equal(HttpStatusCode.Created, memberMembership.StatusCode);
+
+        var now = DateTimeOffset.UtcNow;
+        var task = WorkerTask.Create(tenantId, "integration.test", $"dlq:{Guid.NewGuid():N}",
+            "private://payload/should-not-be-exposed", now, maxAttempts: 1);
+        var leaseId = Guid.NewGuid();
+        task.AcquireLease("integration-worker", leaseId, now, now.AddMinutes(5));
+        task.Start(leaseId, task.FencingToken, now.AddSeconds(1));
+        task.Fail(leaseId, task.FencingToken, "integration.failure",
+            now.AddSeconds(2), now.AddMinutes(1));
+        using (var scope = factory.Services.CreateScope())
+        {
+            var workerDb = scope.ServiceProvider.GetRequiredService<WorkerDbContext>();
+            workerDb.WorkerTasks.Add(task);
+            await workerDb.SaveChangesAsync();
+        }
+
+        client.DefaultRequestHeaders.Remove("X-Test-Subject");
+        client.DefaultRequestHeaders.Remove("X-Test-Role");
+        client.DefaultRequestHeaders.Add("X-Test-Subject", "worker-member");
+        client.DefaultRequestHeaders.Add("X-Tenant-Id", tenantId.ToString());
+        using var memberDenied = await client.GetAsync(
+            $"/api/platform/tenants/{tenantId}/worker/dead-letters");
+        Assert.Equal(HttpStatusCode.Forbidden, memberDenied.StatusCode);
+
+        client.DefaultRequestHeaders.Remove("X-Test-Subject");
+        client.DefaultRequestHeaders.Add("X-Test-Subject", "worker-admin");
+        using var missingIdempotencyKey = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/worker/tasks",
+            new { taskType = "integration.enqueue", payloadReference = "private://payload/input", maxAttempts = 3 });
+        Assert.Equal(HttpStatusCode.BadRequest, missingIdempotencyKey.StatusCode);
+        Assert.Equal("worker.enqueue.idempotency_key_required", await ReadErrorCodeAsync(missingIdempotencyKey));
+
+        client.DefaultRequestHeaders.Add("Idempotency-Key", new string('k', 201));
+        using var oversizedIdempotencyKey = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/worker/tasks",
+            new { taskType = "integration.enqueue", payloadReference = "private://payload/input", maxAttempts = 3 });
+        Assert.Equal(HttpStatusCode.BadRequest, oversizedIdempotencyKey.StatusCode);
+        Assert.Equal("worker.enqueue.idempotency_key_too_long", await ReadErrorCodeAsync(oversizedIdempotencyKey));
+        client.DefaultRequestHeaders.Remove("Idempotency-Key");
+
+        using var missingReplayRequestId = await client.PostAsync(
+            $"/api/platform/tenants/{tenantId}/worker/dead-letters/{Guid.NewGuid()}/replay", null);
+        Assert.Equal(HttpStatusCode.BadRequest, missingReplayRequestId.StatusCode);
+        Assert.Equal("worker.dead_letter.replay_request_id_required", await ReadErrorCodeAsync(missingReplayRequestId));
+
+        // WorkerHostê°€ ë“±ë¡í•˜ì§€ ì•Šì€ ì‘ì—… ìœ í˜•ì€ ì‘ì—… ë ˆì½”ë“œë¥¼ ë§Œë“¤ì§€ ì•Šê³  ê±°ë¶€í•©ë‹ˆë‹¤.
+        client.DefaultRequestHeaders.Add("Idempotency-Key", $"unknown:{Guid.NewGuid():N}");
+        using var unknownTaskType = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/worker/tasks",
+            new { taskType = "integration.unknown", payloadReference = "private://payload/input", maxAttempts = 3 });
+        Assert.Equal(HttpStatusCode.UnprocessableEntity, unknownTaskType.StatusCode);
+        using var unknownTaskTypeError = await JsonDocument.ParseAsync(
+            await unknownTaskType.Content.ReadAsStreamAsync());
+        Assert.Equal("worker.enqueue.task_type_unavailable",
+            unknownTaskTypeError.RootElement.GetProperty("code").GetString());
+        Assert.False(string.IsNullOrWhiteSpace(
+            unknownTaskTypeError.RootElement.GetProperty("description").GetString()));
+        client.DefaultRequestHeaders.Remove("Idempotency-Key");
+
+        // í…ŒìŠ¤íŠ¸ WorkerHostê°€ ë“±ë¡í•œ ìœ í˜•ì„ ì¹´íƒˆë¡œê·¸ì— ì¤€ë¹„í•©ë‹ˆë‹¤.
+        using (var catalogScope = factory.Services.CreateScope())
+        {
+            var workerDb = catalogScope.ServiceProvider.GetRequiredService<WorkerDbContext>();
+            workerDb.WorkerTaskTypes.Add(new WorkerTaskTypeCatalogEntry(
+                "integration.enqueue", "í†µí•© í…ŒìŠ¤íŠ¸ ì‘ì—… ìœ í˜•", DateTimeOffset.UtcNow));
+            await workerDb.SaveChangesAsync();
+        }
+
+        // ë™ì¼ Idempotency Key ì¬ìš”ì²­ì€ ê¸°ì¡´ ì‘ì—…ì„ ë°˜í™˜í•˜ê³ , ë‹¤ë¥¸ ë‚´ìš©ì€ ì¶©ëŒë¡œ ê±°ë¶€í•©ë‹ˆë‹¤.
+        var idempotencyKey = $"api-enqueue:{Guid.NewGuid():N}";
+        client.DefaultRequestHeaders.Add("Idempotency-Key", idempotencyKey);
+        using var enqueueResponse = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/worker/tasks",
+            new { taskType = "integration.enqueue", payloadReference = "private://payload/input", maxAttempts = 3 });
+        Assert.Equal(HttpStatusCode.Created, enqueueResponse.StatusCode);
+        using var enqueueDocument = await JsonDocument.ParseAsync(await enqueueResponse.Content.ReadAsStreamAsync());
+        var enqueuedTaskId = enqueueDocument.RootElement.GetProperty("id").GetGuid();
+        Assert.False(enqueueDocument.RootElement.TryGetProperty("payloadReference", out _));
+
+        using var taskStatusResponse = await client.GetAsync(
+            $"/api/platform/tenants/{tenantId}/worker/tasks/{enqueuedTaskId}");
+        Assert.Equal(HttpStatusCode.OK, taskStatusResponse.StatusCode);
+        using var taskStatusDocument = await JsonDocument.ParseAsync(await taskStatusResponse.Content.ReadAsStreamAsync());
+        var taskStatus = taskStatusDocument.RootElement;
+        Assert.Equal(enqueuedTaskId, taskStatus.GetProperty("id").GetGuid());
+        Assert.Equal("Pending", taskStatus.GetProperty("status").GetString());
+        Assert.Equal(0, taskStatus.GetProperty("attemptCount").GetInt32());
+        Assert.False(taskStatus.TryGetProperty("payloadReference", out _));
+        Assert.False(taskStatus.TryGetProperty("checkpoint", out _));
+        Assert.Equal(0, taskStatus.GetProperty("progressPercent").GetInt32());
+        Assert.False(taskStatus.GetProperty("hasResult").GetBoolean());
+
+        using var missingTaskStatus = await client.GetAsync(
+            $"/api/platform/tenants/{tenantId}/worker/tasks/{Guid.NewGuid()}");
+        Assert.Equal(HttpStatusCode.NotFound, missingTaskStatus.StatusCode);
+
+        // ë‹¤ë¥¸ TenantëŠ” í˜„ì¬ Tenant ì„ íƒ ë° ë©¤ë²„ì‹­ ê²½ê³„ì—ì„œ ì°¨ë‹¨ë©ë‹ˆë‹¤.
+        using var crossTenantTaskStatus = await client.GetAsync(
+            $"/api/platform/tenants/{Guid.NewGuid()}/worker/tasks/{enqueuedTaskId}");
+        Assert.Equal(HttpStatusCode.Forbidden, crossTenantTaskStatus.StatusCode);
+
+        using var duplicateEnqueue = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/worker/tasks",
+            new { taskType = "integration.enqueue", payloadReference = "private://payload/input", maxAttempts = 3 });
+        Assert.Equal(HttpStatusCode.OK, duplicateEnqueue.StatusCode);
+        using var duplicateDocument = await JsonDocument.ParseAsync(await duplicateEnqueue.Content.ReadAsStreamAsync());
+        Assert.Equal(enqueuedTaskId, duplicateDocument.RootElement.GetProperty("id").GetGuid());
+
+        using var conflictingEnqueue = await client.PostAsJsonAsync(
+            $"/api/platform/tenants/{tenantId}/worker/tasks",
+            new { taskType = "integration.enqueue", payloadReference = "private://payload/changed", maxAttempts = 3 });
+        Assert.Equal(HttpStatusCode.Conflict, conflictingEnqueue.StatusCode);
+        client.DefaultRequestHeaders.Remove("Idempotency-Key");
+
+        using var listResponse = await client.GetAsync(
+            $"/api/platform/tenants/{tenantId}/worker/dead-letters?page=1&pageSize=10");
+        Assert.Equal(HttpStatusCode.OK, listResponse.StatusCode);
+        using var listDocument = await JsonDocument.ParseAsync(await listResponse.Content.ReadAsStreamAsync());
+        var items = listDocument.RootElement.GetProperty("items");
+        Assert.Single(items.EnumerateArray());
+        Assert.Equal(task.Id, items[0].GetProperty("id").GetGuid());
+        Assert.False(items[0].TryGetProperty("payloadReference", out _));
+
+        using var invalidDeadLetterQuery = await client.GetAsync(
+            $"/api/platform/tenants/{tenantId}/worker/dead-letters?page=1&pageSize=101");
+        Assert.Equal(HttpStatusCode.BadRequest, invalidDeadLetterQuery.StatusCode);
+        Assert.Equal("worker.dead_letter.invalid_query", await ReadErrorCodeAsync(invalidDeadLetterQuery));
+
+        using var invalidDeadLetterPage = await client.GetAsync(
+            $"/api/platform/tenants/{tenantId}/worker/dead-letters?page={int.MaxValue}&pageSize=100");
+        Assert.Equal(HttpStatusCode.BadRequest, invalidDeadLetterPage.StatusCode);
+        Assert.Equal("worker.dead_letter.invalid_page", await ReadErrorCodeAsync(invalidDeadLetterPage));
+
+        var replayRequestId = Guid.NewGuid();
+        client.DefaultRequestHeaders.Add("Replay-Request-Id", replayRequestId.ToString());
+        using var replayResponse = await client.PostAsync(
+            $"/api/platform/tenants/{tenantId}/worker/dead-letters/{task.Id}/replay", null);
+        Assert.Equal(HttpStatusCode.Created, replayResponse.StatusCode);
+        using var replayDocument = await JsonDocument.ParseAsync(await replayResponse.Content.ReadAsStreamAsync());
+        var replayTaskId = replayDocument.RootElement.GetProperty("replayTaskId").GetGuid();
+        Assert.NotEqual(task.Id, replayTaskId);
+
+        // ë™ì¼ ìš”ì²­ IDì˜ ì¬ì „ì†¡ì€ ìƒˆ ì‘ì—…ì„ ë§Œë“¤ì§€ ì•Šê³  ê¸°ì¡´ ì¬ì²˜ë¦¬ ì‘ì—…ì„ ë°˜í™˜í•©ë‹ˆë‹¤.
+        using var duplicateReplayResponse = await client.PostAsync(
+            $"/api/platform/tenants/{tenantId}/worker/dead-letters/{task.Id}/replay", null);
+        Assert.Equal(HttpStatusCode.Created, duplicateReplayResponse.StatusCode);
+        using var duplicateReplayDocument = await JsonDocument.ParseAsync(
+            await duplicateReplayResponse.Content.ReadAsStreamAsync());
+        Assert.Equal(replayTaskId, duplicateReplayDocument.RootElement.GetProperty("replayTaskId").GetGuid());
+        client.DefaultRequestHeaders.Remove("Replay-Request-Id");
+
+        using var repeatedList = await client.GetAsync(
+            $"/api/platform/tenants/{tenantId}/worker/dead-letters");
+        Assert.Equal(HttpStatusCode.OK, repeatedList.StatusCode);
+        using var repeatedDocument = await JsonDocument.ParseAsync(await repeatedList.Content.ReadAsStreamAsync());
+        Assert.Equal(task.Id, repeatedDocument.RootElement.GetProperty("items")[0].GetProperty("id").GetGuid());
+    }
+
+
+    [Fact]
+    public async Task QuotaThresholdEventsRecordWarningExceededAndResolvedTransitionsOnlyOnce()
+    {
+        using var factory = new ApiHostFactory();
+        using var client = factory.CreateClient();
+        client.DefaultRequestHeaders.Add("X-Test-Subject", "platform-admin");
+        client.DefaultRequestHeaders.Add("X-Test-Role", "platform_admin");
+
+        var suffix = Guid.NewGuid().ToString("N")[..8];
+        using var tenantResponse = await client.PostAsJsonAsync("/api/platform/tenants", new
+        {
+            code = $"QT-{suffix}",
+            name = "Quota ì „ì´ í…ŒìŠ¤íŠ¸ Tenant"
+        });
+        Assert.Equal(HttpStatusCode.Created, tenantResponse.StatusCode);
+        var tenantId = await ReadIdAsync(tenantResponse);
+
+        await using var scope = factory.Services.CreateAsyncScope();
+        var platformDb = scope.ServiceProvider.GetRequiredService<PlatformDbContext>();
+        var dataSetDb = scope.ServiceProvider.GetRequiredService<DataSetDbContext>();
+        var storageAdapter = scope.ServiceProvider.GetRequiredService<IDataSetStorageAdapter>();
+        var snapshotService = scope.ServiceProvider.GetRequiredService<DataSetStorageUsageSnapshotService>();
+
+        var allocation = new DataSetStorageAllocation(
+            new EDAN.Tensor.DataSet.Domain.Model.DataSetId(Guid.NewGuid()),
+            new EDAN.Tensor.DataSet.Domain.Model.DataSetScope(tenantId, Guid.NewGuid(), Guid.NewGuid()));
+        var storageReference = await storageAdapter.AllocateAsync(allocation);
+        await using (var content = new MemoryStream(new byte[45]))
+            await storageAdapter.WriteAsync(allocation, storageReference, content,
+                new DataSetStorageQuotaPolicy(null, null, null, null));
+
+        var policy = StorageQuotaPolicy.Create(
+            Guid.NewGuid(), new TenantId(tenantId), StorageQuotaPolicyScope.Tenant, tenantId,
+            tenantLimitBytes: 50, organizationLimitBytes: null, projectLimitBytes: null, dataSetLimitBytes: null,
+            warningThresholdPercent: 80, planCode: "Community", updatedBy: "integration-test",
+            nowUtc: DateTimeOffset.UtcNow);
+        platformDb.StorageQuotaPolicies.Add(policy);
+        await platformDb.SaveChangesAsync();
+
+        await snapshotService.CaptureDueAsync();
+        await snapshotService.CaptureDueAsync();
+        var warningOnly = await dataSetDb.QuotaThresholdEvents.AsNoTracking()
+            .Where(x => x.PolicyId == policy.Id).OrderBy(x => x.Id).ToListAsync();
+        var warning = Assert.Single(warningOnly);
+        Assert.Equal("Warning", warning.EventType);
+        Assert.Equal(45, warning.UsedBytes);
+        Assert.Equal(50, warning.LimitBytes);
+        Assert.Equal(1, warning.PolicyVersion);
 
         policy.Update(tenantLimitBytes: 40, organizationLimitBytes: null, projectLimitBytes: null,
             dataSetLimitBytes: null, warningThresholdPercent: 80, planCode: "Community",
