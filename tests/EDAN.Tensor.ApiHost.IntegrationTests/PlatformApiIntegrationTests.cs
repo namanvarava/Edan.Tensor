@@ -69,6 +69,12 @@ public sealed class PlatformApiIntegrationTests
 
         using var mismatch = await client.GetAsync($"/api/v1/system/menus?tenantId={Guid.NewGuid():D}");
         Assert.Equal(HttpStatusCode.BadRequest, mismatch.StatusCode);
+
+        client.DefaultRequestHeaders.Remove("X-Tenant-Id");
+        client.DefaultRequestHeaders.Add("X-Tenant-Id", Guid.NewGuid().ToString("D"));
+        using var mismatchedHeader = await client.GetAsync($"/api/v1/system/menus?tenantId={tenantId:D}");
+        Assert.Equal(HttpStatusCode.BadRequest, mismatchedHeader.StatusCode);
+        Assert.Equal("tenant.context_mismatch", await ReadErrorCodeAsync(mismatchedHeader));
     }
 
     /// <summary>초대 생성·조회·재전송·수락과 Tenant 관리자 경계를 실제 HTTP 요청으로 검증합니다.</summary>
