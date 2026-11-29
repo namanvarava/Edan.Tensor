@@ -12,7 +12,9 @@ public static class ModuleV1Endpoints
 {
     public static void MapModuleV1Endpoints(this IEndpointRouteBuilder endpoints)
     {
-        var system = endpoints.MapGroup("/api/v1/system").WithTags("System v1").RequireAuthorization("TenantMember").AddEndpointFilter<TenantMembershipAuthorizationFilter>();
+        var system = endpoints.MapGroup("/api/v1/system").WithTags("System v1").RequireAuthorization("TenantMember")
+            .AddEndpointFilter<TenantContextConsistencyFilter>()
+            .AddEndpointFilter<TenantMembershipAuthorizationFilter>();
         var listMenus = system.MapGet("/menus", (Guid tenantId, HttpRequest request, ISystemMenuService service) =>
             TenantResponse(tenantId, request, () => Results.Ok(new SystemMenuPageContract(
                 service.List(tenantId, request.Query["search"], ParseBool(request.Query["isEnabled"]), ParseInt(request.Query["page"], 1), ParseInt(request.Query["pageSize"], 50), request.Query["sort"]), 0, ParseInt(request.Query["page"], 1), ParseInt(request.Query["pageSize"], 50)))));
@@ -22,7 +24,9 @@ public static class ModuleV1Endpoints
         createMenu.AddEndpointFilter<TenantAdministratorAuthorizationFilter>();
         createMenu.WithName("CreateSystemMenuV1").WithOpenApi(operation => { operation.Summary = "시스템 메뉴 등록"; return operation; });
 
-        var master = endpoints.MapGroup("/api/v1/master").WithTags("Master v1").RequireAuthorization("TenantMember").AddEndpointFilter<TenantMembershipAuthorizationFilter>();
+        var master = endpoints.MapGroup("/api/v1/master").WithTags("Master v1").RequireAuthorization("TenantMember")
+            .AddEndpointFilter<TenantContextConsistencyFilter>()
+            .AddEndpointFilter<TenantMembershipAuthorizationFilter>();
         var listCodes = master.MapGet("/codes", (Guid tenantId, HttpRequest request, IMasterCodeService service) =>
             TenantResponse(tenantId, request, () => Results.Ok(new MasterCodePageContract(
                 service.List(tenantId, request.Query["groupCode"], request.Query["search"], ParseBool(request.Query["isEnabled"]), ParseInt(request.Query["page"], 1), ParseInt(request.Query["pageSize"], 50), request.Query["sort"]), 0, ParseInt(request.Query["page"], 1), ParseInt(request.Query["pageSize"], 50)))));
@@ -32,7 +36,9 @@ public static class ModuleV1Endpoints
         createCode.AddEndpointFilter<TenantAdministratorAuthorizationFilter>();
         createCode.WithName("CreateMasterCodeV1").WithOpenApi(operation => { operation.Summary = "공통코드 등록"; return operation; });
 
-        var business = endpoints.MapGroup("/api/v1/business").WithTags("Business v1").RequireAuthorization("TenantMember").AddEndpointFilter<TenantMembershipAuthorizationFilter>();
+        var business = endpoints.MapGroup("/api/v1/business").WithTags("Business v1").RequireAuthorization("TenantMember")
+            .AddEndpointFilter<TenantContextConsistencyFilter>()
+            .AddEndpointFilter<TenantMembershipAuthorizationFilter>();
         var listWorkItems = business.MapGet("/work-items", (Guid tenantId, HttpRequest request, IBusinessWorkItemService service) =>
             TenantResponse(tenantId, request, () => Results.Ok(new BusinessWorkItemPageContract(
                 service.List(tenantId, request.Query["workType"], request.Query["status"], ParseInt(request.Query["page"], 1), ParseInt(request.Query["pageSize"], 50), request.Query["sort"]), 0, ParseInt(request.Query["page"], 1), ParseInt(request.Query["pageSize"], 50)))));
@@ -52,4 +58,25 @@ public static class ModuleV1Endpoints
 
     private static int ParseInt(string? value, int fallback) => int.TryParse(value, out var parsed) ? Math.Clamp(parsed, 1, 200) : fallback;
     private static bool? ParseBool(string? value) => bool.TryParse(value, out var parsed) ? parsed : null;
+}
+
+/// <summary>v1 모듈 요청의 Tenant query 값과 헤더가 서로 다른 경우를 멤버십 검사보다 먼저 거부합니다.</summary>
+internal sealed class TenantContextConsistencyFilter : IEndpointFilter
+{
+    public async ValueTask<object?> InvokeAsync(EndpointFilterInvocationContext context, EndpointFilterDelegate next)
+    {
+        var queryTenant = context.HttpContext.Request.Query["tenantId"].FirstOrDefault();
+        var headerTenant = context.HttpContext.Request.Headers["X-Tenant-Id"].FirstOrDefault();
+        if (!Guid.TryParse(queryTenant, out var queryTenantId)
+            || !Guid.TryParse(headerTenant, out var headerTenantId)
+            || queryTenantId != headerTenantId)
+        {
+            return Results.Problem(
+                "X-Tenant-Id must match the tenantId query value.",
+                statusCode: StatusCodes.Status400BadRequest,
+                extensions: new Dictionary<string, object?> { ["code"] = "tenant.context_mismatch" });
+        }
+
+        return await next(context);
+    }
 }
